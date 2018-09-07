@@ -1,6 +1,6 @@
 Op-Eds, reporting, LTEs and other media hits about technology assessment.
 
-## Commentary and journalism about OTA (highlights)
+### Commentary and journalism about OTA (highlights)
 
 *   Jessica Rosenworcel, “[The Facebook hearings demonstrate the need for technology policy experts in Congress](https://www.nbcnews.com/think/opinion/facebook-hearings-demonstrate-need-technology-policy-experts-congress-ncna865611)” NBC News, April 13, 2018.
 
