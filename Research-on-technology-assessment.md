@@ -1,5 +1,3 @@
-## RESEARCH
-
 Research papers, books and other major publications about technology assessment.
 
 **Pre-OTA**
