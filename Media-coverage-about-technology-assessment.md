@@ -1,4 +1,4 @@
-Op-Eds, reporting, LTEs and other media hits about technology assessment.
+Commentary and other media hits about technology assessment.
 
 ### Op-Eds, blogs and LTEs
 
