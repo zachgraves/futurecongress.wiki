@@ -10,6 +10,8 @@
 
 *   NAPA study & Expansion of GAO TA in 115th Congress: “Senate Report for Legislative Branch Appropriations Act, 2019 ([S. Rept. 115-274](https://www.congress.gov/congressional-report/115th-congress/senate-report/274/1)),” “House Report for Legislative Branch Appropriations Act, 2019 ([H. Rept. 115-697](https://www.congress.gov/congressional-report/115th-congress/house-report/697/1)).”
 
+**Unsuccessful legislative actions**
+
 **Committee hearings**
 
 *   109th Congress: July 25, 2006 hearing on “[Scientific and Technical Advice for the U.S. Congress](http://ota.fas.org/legislation/testimonyfull_7-25-06.pdf)” before the House Committee on Science.
