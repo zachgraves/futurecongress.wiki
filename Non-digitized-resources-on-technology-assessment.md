@@ -1,3 +1,3 @@
-## Non-digitized resources
+## NON-DIGITIZED RESOURCES
 
 * (To be added)
