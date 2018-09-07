@@ -1,6 +1,6 @@
 ## RESEARCH
 
-Research by about technology assessment.
+Research papers, books and other major publications about technology assessment.
 
 **Pre-OTA**
 
