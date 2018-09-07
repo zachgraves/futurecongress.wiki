@@ -1,6 +1,6 @@
 Op-Eds, reporting, LTEs and other media hits about technology assessment.
 
-### Commentary and journalism about OTA (highlights)
+### Op-Eds, blogs and LTEs
 
 *   Jessica Rosenworcel, “[The Facebook hearings demonstrate the need for technology policy experts in Congress](https://www.nbcnews.com/think/opinion/facebook-hearings-demonstrate-need-technology-policy-experts-congress-ncna865611)” NBC News, April 13, 2018.
 
@@ -10,6 +10,10 @@ Op-Eds, reporting, LTEs and other media hits about technology assessment.
 
 *   Zach Graves, “[Technology assessment: Can the GAO fulfill the OTA’s mission?,](https://www.rstreet.org/2018/04/26/technology-assessment-can-the-gao-fulfill-the-otas-mission/)” Legbranch.com, April 26, 2018.
 
+*   Ash Carter, “LTE Re: ‘Why Congress Needs to Revive its Tech Support Team,’” Wired, August, 2018 
+
+### Journalism
+
 *   Clive Thompson, “[Why Congress Needs to Revive its Tech Support Team,](https://www.wired.com/story/why-congress-needs-to-revive-its-tech-support-team/)” Wired, July, 2018.
 
-*   Ash Carter, “LTE Re: ‘Why Congress Needs to Revive its Tech Support Team,’” Wired, August, 2018  
+
