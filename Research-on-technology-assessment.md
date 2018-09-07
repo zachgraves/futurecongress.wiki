@@ -1,6 +1,6 @@
 ## RESEARCH
 
-Research by academics, civil-society organizations and other non-government entities about technology assessment.
+Research by about technology assessment.
 
 **Pre-OTA**
 
