@@ -46,8 +46,9 @@
 * [First Branch Forecast Newsletter](https://medium.com/@danielschuman/first-branch-forecast-newsletter-58569af376c1)
 * [Legbranch.com](http://legbranch.com/)
 * [Legislativeprocedure.com](https://www.legislativeprocedure.com/)
-*[FixGov](https://www.brookings.edu/blog/fixgov/)
+* [FixGov](https://www.brookings.edu/blog/fixgov/)
+* [Daniel Schuman's Medium page](https://medium.com/@danielschuman)
 
 # Books and white papers
 
-* (To be added)
+* [Legbranch.com's resources list](http://www.legbranch.com/research/)
