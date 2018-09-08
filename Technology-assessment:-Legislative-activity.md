@@ -7,13 +7,13 @@
 ## 104th Congress
 
 **Successful legislative actions**
-* [H.R.2492](https://www.congress.gov/bill/104th-congress/house-bill/2492/text) - Legislative Branch Appropriations Act, 1996. Eliminates funding for OTA.
+* [H.R.2492](https://www.congress.gov/bill/104th-congress/house-bill/2492/text) - Legislative Branch Appropriations Act, 1996. Eliminates funding for OTA. Became law 19-Nov-1995.
 
 **Unsuccessful legislative actions**
-* [H.Amdt.451 to H.Amdt.450 (Agreed 228 - 201)](https://www.congress.gov/amendment/104th-congress/house-amendment/451). An amendment, offered as a substitute to the Fazio amendment to reduce the appropriation for the Library of Congress by $15 million and to increase the appropriation for the Congressional Research Service by an equal amount, to enable CRS to assume the functions of the Office of Technology Assessment.
-* [H.Amdt.450 to H.R.1854 (Failed 213 - 214)](https://www.congress.gov/amendment/104th-congress/house-amendment/450). An amendment to restore funding for the Office of Technology Assessment. The amendment would add $18.6 million in funds to continue funding of the office at a level 15% less than current levels.
-* [S.Amdt.1808 to H.R.1854 (Motion to table agreed 54-45)](https://www.congress.gov/amendment/104th-congress/senate-amendment/1808). To restore funding to the Office of Technology Assessment.
-* [H.Amdt.452 to H.R.1854 (Agreed 220 - 204)](https://www.congress.gov/amendment/104th-congress/house-amendment/452). An amendment, as amended by the Houghton amendment, to reduce the appropriation for the Library of Congress by $15 million and to increase the appropriation for the Congressional Research Service by an equal amount, to enable CRS to assume the functions of the Office of Technology Assessment. The amendment is identical to amendment No. 5, as amended by amendment No. 6, on which the proceedings of June 21, 1995 were vacated.
+* [H.Amdt.451 to H.Amdt.450](https://www.congress.gov/amendment/104th-congress/house-amendment/451). An amendment, offered as a substitute to the Fazio amendment to reduce the appropriation for the Library of Congress by $15 million and to increase the appropriation for the Congressional Research Service by an equal amount, to enable CRS to assume the functions of the Office of Technology Assessment. _Vote 21-Jun-1995; Agreed 228 - 201_.
+* [H.Amdt.450 to H.R.1854](https://www.congress.gov/amendment/104th-congress/house-amendment/450). An amendment to restore funding for the Office of Technology Assessment. The amendment would add $18.6 million in funds to continue funding of the office at a level 15% less than current levels. _Vote 21-Jun-1995; Failed 213 - 214_.
+* [S.Amdt.1808 to H.R.1854](https://www.congress.gov/amendment/104th-congress/senate-amendment/1808). To restore funding to the Office of Technology Assessment. _Vote 20-July-1995; Motion to table agreed 54-45_.
+* [H.Amdt.452 to H.R.1854](https://www.congress.gov/amendment/104th-congress/house-amendment/452). An amendment, as amended by the Houghton amendment, to reduce the appropriation for the Library of Congress by $15 million and to increase the appropriation for the Congressional Research Service by an equal amount, to enable CRS to assume the functions of the Office of Technology Assessment. The amendment is identical to amendment No. 5, as amended by amendment No. 6, on which the proceedings of June 21, 1995 were vacated. _Vote 22-Jun-1995; Agreed 220 - 204_.
 * [H.R.1854](https://www.congress.gov/bill/104th-congress/house-bill/1854) - Legislative Branch Appropriations Act, 1996 (vetoed).
 
 ## 107th Congress
