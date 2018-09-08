@@ -30,4 +30,6 @@ Research papers, books and other major publications about technology assessment.
 
 *   Genevieve J. Knezo, “[Technology Assessment in Congress: History and Legislative Options](https://www.everycrsreport.com/reports/RS21586.html),” Congressional Research Service, August 21, 2006. 
 
+* Zach Graves, [Testimony before the U.S. House of Representatives, Committee on Appropriations, Legislative Branch Subcommittee](https://www.rstreet.org/2018/04/17/zach-graves-testimony-before-the-u-s-house-of-representatives-committee-on-appropriations-legislative-branch-subcommittee/), April 17, 2018
+
  
