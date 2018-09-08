@@ -1,4 +1,4 @@
-Welcome to the futurecongress wiki! 
+Welcome to the [FutureCongress](www.futurecongress.org) wiki! 
 
 # Technology assessment
 
