@@ -19,7 +19,8 @@
 
 **Pending legislative actions**
 
-* (To be added)
+* [S.3357 - Anti-Corruption and Public Integrity Act, 115th Congress](https://www.congress.gov/bill/115th-congress/senate-bill/3357)
+* [H.Res.849, 115th Congress](https://www.congress.gov/bill/115th-congress/house-resolution/849)
 
 **Committee hearings**
 
