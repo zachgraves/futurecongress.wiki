@@ -15,7 +15,7 @@
 * [H.Amdt.711 to H.R.2551, 112th Congress (Failed 176 - 235)](https://www.congress.gov/amendment/112th-congress/house-amendment/711)
 * [H.Amdt.649 to H.R.4487, 113th Congress (Failed 164 - 248)](https://www.congress.gov/amendment/113th-congress/house-amendment/649)
 * [H.Amndt.1171 to H.R.5325, 114th Congress (Failed 179 - 223)](https://www.congress.gov/amendment/114th-congress/house-amendment/1171)
-* [H.Amdt.761 to H.R.5895, 115th Congress (195 - 217)](https://www.congress.gov/amendment/115th-congress/house-amendment/761)
+* [H.Amdt.761 to H.R.5895, 115th Congress (Failed 195 - 217)](https://www.congress.gov/amendment/115th-congress/house-amendment/761)
 
 **Pending legislative actions**
 
