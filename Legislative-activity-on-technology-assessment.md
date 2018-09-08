@@ -1,5 +1,3 @@
-## LEGISLATIVE ACTIVITY
-
 **Successful legislative actions**
 
 *   Authorizing legislation for OTA: [Public Law 92-484](https://www.gpo.gov/fdsys/pkg/STATUTE-86/pdf/STATUTE-86-Pg797.pdf), “Technology Assessment Act of 1972.”; See also: [2 U.S.C. 15 §§ 471-481](https://www.law.cornell.edu/uscode/text/2/chapter-15).
