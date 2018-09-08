@@ -31,7 +31,8 @@
 
 * [Article I Project](https://www.lee.senate.gov/public/index.cfm/article1project)
 
-# Blogs
+# Blogs and newsletters
 
+* [First Branch Forecast Newsletter](https://medium.com/@danielschuman/first-branch-forecast-newsletter-58569af376c1)
 * [Legbranch.com](http://legbranch.com/)
 * [Legislativeprocedure.com](https://www.legislativeprocedure.com/)
