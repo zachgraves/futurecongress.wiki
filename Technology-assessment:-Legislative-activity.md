@@ -33,6 +33,10 @@
 * [S.Amdt.1808 to H.R.1854](https://www.congress.gov/amendment/104th-congress/senate-amendment/1808). To restore funding to the Office of Technology Assessment. _Vote 20-July-1995; Motion to table agreed 54-45_.
 * [H.R.1854](https://www.congress.gov/bill/104th-congress/house-bill/1854) - Legislative Branch Appropriations Act, 1996. _Vetoed 3-Oct-1995_.
 
+**Hearings**
+
+* House Committee on Appropriations, “[Downsizing government and setting priorities of federal programs](https://ia802701.us.archive.org/15/items/downsizinggovern02unit/downsizinggovern02unit.pdf),” 14-April-1995.
+
 ## 107th Congress
 
 **Successful legislative actions**
