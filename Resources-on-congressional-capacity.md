@@ -1,23 +1,32 @@
 
 # Institutions working on congressional capacity
 
-### Think tanks, advocacy groups and CSOs
+## Civil society organizations
 
-* [Congressional Management Foundation](http://www.congressfoundation.org/)
-* [Demand Progress](https://demandprogress.org/policy/)
-* [Congressional Institute](https://www.conginst.org/)
-* [OpenGov Foundation](https://www.opengovfoundation.org/)
-* [R Street Institute - Governance Program](https://www.rstreet.org/issue/governance/)
+**Think tanks**
+
 * [Brookings Institution - Governance Studies Program](https://www.brookings.edu/program/governance-studies/)
-* [Lincoln Network - HillSDK](http://hillsdk.joinlincoln.org/)
+* [R Street Institute - Governance Program](https://www.rstreet.org/issue/governance/)
 * [American Enterprise Institute](http://www.aei.org/policy/politics-and-public-opinion/)
 
-### Academic Centers
+**Advocacy groups**
+
+* [Demand Progress](https://demandprogress.org/policy/)
+* [OpenGov Foundation](https://www.opengovfoundation.org/)
+* [Lincoln Network - HillSDK](http://hillsdk.joinlincoln.org/)
+* [Protect Democracy](https://protectdemocracy.org/)
+
+**Other non-profits**
+
+* [Congressional Institute](https://www.conginst.org/)
+* [Congressional Management Foundation](http://www.congressfoundation.org/)
+
+**Academic Centers**
 
 * [Beeck Center at Georgetown University](http://beeckcenter.georgetown.edu/)
 * [Institute for Technology Law & Policy at Georgetown Law](https://www.georgetowntech.org/)
 
-### Foundations
+**Foundations**
 
 * [Democracy Fund](https://www.democracyfund.org/priorities)
 * [Hewlett Foundation - Madison Initiative ](https://hewlett.org/strategy/madison-initiative/)
