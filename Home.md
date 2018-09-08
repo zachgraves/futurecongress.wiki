@@ -13,3 +13,7 @@ Click on one of the sections below for links and resources on technology assessm
 # Congressional fellowships
 
 ### [List of congressional fellowships](https://github.com/zachgraves/futurecongress/wiki/List-of-congressional-fellowships)
+
+# Congressional capacity
+
+### [Resources]
