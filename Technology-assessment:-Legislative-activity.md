@@ -55,6 +55,7 @@
 **Unsuccessful legislative actions**
 
 * [H.Amndt.1171 to H.R.5325 (Failed 179 - 223)](https://www.congress.gov/amendment/114th-congress/house-amendment/1171)
+* [H.Res.605](https://www.congress.gov/bill/114th-congress/house-resolution/605)
 
 ## 115th Congress
 
