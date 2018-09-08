@@ -9,6 +9,7 @@
 **Successful legislative actions**
 
 * Appropriations: [H.R. 6691 ](https://www.govtrack.us/congress/bills/93/hr6691/text/enr). Initial funding for OTA. _Enacted 1-Nov-1973_.
+* Appropriations: [H.R. 14012](https://www.govtrack.us/congress/bills/93/hr14012). Funding for OTA. _Enacted 13-Aug-1974_.
 
 ## 104th Congress
 
