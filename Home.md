@@ -10,7 +10,7 @@ Click on one of the sections below for links and resources on technology assessm
 
 ### [Legislative activity](https://github.com/zachgraves/futurecongress/wiki/Technology-assessment:-Legislative-activity)
 
-### [Archived agency reports and documents](https://github.com/zachgraves/futurecongress/wiki/Agency-reports-and-documents)
+### [Legislative agency reports and documents](https://github.com/zachgraves/futurecongress/wiki/Agency-reports-and-documents)
 
 # Congressional fellowships
 
