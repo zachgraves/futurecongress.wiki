@@ -1,3 +1,5 @@
+For more information on congressional fellowships, see this [CRS report](https://www.senate.gov/CRSpubs/1f2aeca3-772c-4de2-a991-cb47a02967b5.pdf). Note that this list is not comprehensive.
+
 ### Technical
 
 * [TechCongress Congressional Innovation Fellowship](https://www.techcongress.io/)
