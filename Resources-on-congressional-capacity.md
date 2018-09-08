@@ -3,6 +3,11 @@
 
 ## Civil society organizations
 
+**Congress-focused nonprofits**
+
+* [Congressional Institute](https://www.conginst.org/)
+* [Congressional Management Foundation](http://www.congressfoundation.org/)
+
 **Think tanks**
 
 * [Brookings Institution - Governance Studies Program](https://www.brookings.edu/program/governance-studies/)
@@ -16,10 +21,11 @@
 * [Lincoln Network - HillSDK](http://hillsdk.joinlincoln.org/)
 * [Protect Democracy](https://protectdemocracy.org/)
 
-**Other non-profits**
+**Coalitions**
 
-* [Congressional Institute](https://www.conginst.org/)
-* [Congressional Management Foundation](http://www.congressfoundation.org/)
+* [FutureCongress](http://www.futurecongress.org)
+* [Congressional Data Coalition](http://congressionaldata.org/)
+* [Congress of Tomorrow](https://congressoftomorrow.com/)
 
 **Academic Centers**
 
@@ -31,13 +37,7 @@
 * [Democracy Fund](https://www.democracyfund.org/priorities)
 * [Hewlett Foundation - Madison Initiative ](https://hewlett.org/strategy/madison-initiative/)
 
-### Coalitions
-
-* [FutureCongress](http://www.futurecongress.org)
-* [Congressional Data Coalition](http://congressionaldata.org/)
-* [Congress of Tomorrow](https://congressoftomorrow.com/)
-
-### Government
+## Government
 
 * [Article I Project](https://www.lee.senate.gov/public/index.cfm/article1project)
 
@@ -46,6 +46,7 @@
 * [First Branch Forecast Newsletter](https://medium.com/@danielschuman/first-branch-forecast-newsletter-58569af376c1)
 * [Legbranch.com](http://legbranch.com/)
 * [Legislativeprocedure.com](https://www.legislativeprocedure.com/)
+*[FixGov](https://www.brookings.edu/blog/fixgov/)
 
 # Books and white papers
 
