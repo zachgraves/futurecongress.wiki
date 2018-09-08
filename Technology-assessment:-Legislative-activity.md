@@ -66,6 +66,7 @@
 
 **Unsuccessful legislative actions**
 
+* [H.Amdt.219 to H.R.3219 (Failed 191 - 236)](https://www.congress.gov/amendment/115th-congress/house-amendment/219)
 * [H.Amdt.761 to H.R.5895 (Failed 195 - 217)](https://www.congress.gov/amendment/115th-congress/house-amendment/761)
 
 **Hearings**
