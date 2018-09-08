@@ -8,15 +8,15 @@
 
 **Successful legislative actions**
 
-* Appropriations: [H.R. 6691](https://www.govtrack.us/congress/bills/93/hr6691/text/enr). Initial funding for OTA. _Enacted 1-Nov-1973_.
-* Appropriations: [H.R. 14012](https://www.govtrack.us/congress/bills/93/hr14012). Funding for OTA. _Enacted 13-Aug-1974_.
+* Appropriations: [H.R. 6691](https://www.govtrack.us/congress/bills/93/hr6691/text/enr). Initial funding for OTA of $2,000,000. _Enacted 1-Nov-1973_.
+* Appropriations: [H.R. 14012](https://www.govtrack.us/congress/bills/93/hr14012). Funding for OTA of $4,000,000. _Enacted 13-Aug-1974_.
 
 ## 94th Congress
 
 **Successful legislative actions**
 
 * [H.R. 11804](https://www.govtrack.us/congress/bills/94/hr11804). Includes directive for OTA to conduct a study of the Federal Railroad Safety Act of 1970. _Enacted 8-Jul-1976_.
-* Appropriations: [H.R. 13172](https://www.govtrack.us/congress/bills/94/hr13172). Supplements OTA budget by $93,000. _Enacted 1-Jul-1976.
+* Appropriations: [H.R. 13172](https://www.govtrack.us/congress/bills/94/hr13172). Supplements OTA budget by $93,000. _Enacted 1-Jul-1976_.
 
 ## 104th Congress
 
