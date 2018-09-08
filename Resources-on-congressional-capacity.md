@@ -56,6 +56,9 @@
 
 **Books**
 * Thomas Mann and Norm Ornstein, [_The Broken Branch: How Congress Is Failing America and How to Get It Back on Track_](https://www.amazon.com/Broken-Branch-Congress-Institutions-Democracy/dp/0195368711)
+*   Peter Blair, _[Congress’s Own Think Tank](https://www.amazon.com/Congresss-Own-Think-Tank-Technology/dp/1137360895/)_ (New York: Palgrave Pivot, 2013).
+*   Bruce Bimber, _[The Politics of Expertise in Congress](https://www.amazon.com/Politics-Expertise-Congress-Technology-Assessment/dp/079143060X)_ (New York: SUNY Press, 1996).
+*   M. Granger Morgan and Jon Peha, _[Science and Technology Advice for Congress](https://www.amazon.com/Science-Technology-Advice-Congress-Granger/dp/1891853740)_ (New York: RFF Press, 2003).
 
 **White papers, articles and major publications**
 * (to be added)
