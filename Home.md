@@ -4,7 +4,7 @@ Welcome to the [FutureCongress](http://www.futurecongress.org) wiki!
 
 Click on one of the sections below for links and resources on technology assessment.
 
-### [Research](https://github.com/zachgraves/futurecongress/wiki/Technology-assessment:Research)
+### [Research](https://github.com/zachgraves/futurecongress/wiki/Technology-assessment:-Research)
 
 ### [Media coverage](https://github.com/zachgraves/futurecongress/wiki/Technology-assessment:-Media-coverage)
 
