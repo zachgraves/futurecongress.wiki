@@ -9,6 +9,7 @@
 * [OpenGov Foundation](https://www.opengovfoundation.org/)
 * [R Street Institute - Governance Program](https://www.rstreet.org/issue/governance/)
 * [Brookings Institution - Governance Studies Program](https://www.brookings.edu/program/governance-studies/)
+* [Lincoln Network - HillSDK](http://hillsdk.joinlincoln.org/)
 * [American Enterprise Institute](http://www.aei.org/policy/politics-and-public-opinion/)
 
 ### Academic Centers
