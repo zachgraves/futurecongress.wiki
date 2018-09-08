@@ -12,7 +12,7 @@ Commentary and other media hits about technology assessment.
 
 *   Ash Carter, “LTE Re: ‘Why Congress Needs to Revive its Tech Support Team,’” Wired, August, 2018 
 
-### Journalism
+### Articles and journalistic coverage
 
 *   Clive Thompson, “[Why Congress Needs to Revive its Tech Support Team,](https://www.wired.com/story/why-congress-needs-to-revive-its-tech-support-team/)” Wired, July, 2018.
 
