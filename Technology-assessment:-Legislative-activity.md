@@ -23,7 +23,7 @@
 ## 104th Congress
 
 **Successful legislative actions**
-* [H.R.2492](https://www.congress.gov/bill/104th-congress/house-bill/2492/text) - Legislative Branch Appropriations Act, 1996. Eliminates funding for OTA. Became law 19-Nov-1995. See: [Public Law 104–53](https://www.congress.gov/104/plaws/publ53/PLAW-104publ53.pdf). 
+* [H.R.2492](https://www.congress.gov/bill/104th-congress/house-bill/2492/text) - Legislative Branch Appropriations Act, 1996. Eliminates funding for OTA. See: [Public Law 104–53](https://www.congress.gov/104/plaws/publ53/PLAW-104publ53.pdf). _Enacted 19-Nov-1995_.
 
 **Unsuccessful legislative actions**
 * [H.Amdt.451 to H.Amdt.450 (Amends H.R.1854)](https://www.congress.gov/amendment/104th-congress/house-amendment/451). An amendment, offered as a substitute to the Fazio amendment to reduce the appropriation for the Library of Congress by $15 million and to increase the appropriation for the Congressional Research Service by an equal amount, to enable CRS to assume the functions of the Office of Technology Assessment. _Vote 21-Jun-1995; Agreed 228 - 201_.
@@ -35,7 +35,7 @@
 
 **Hearings**
 
-* House Committee on Appropriations, “[Downsizing government and setting priorities of federal programs](https://ia802701.us.archive.org/15/items/downsizinggovern02unit/downsizinggovern02unit.pdf),” 14-April-1995.
+* House Committee on Appropriations, “[Downsizing government and setting priorities of federal programs](https://ia802701.us.archive.org/15/items/downsizinggovern02unit/downsizinggovern02unit.pdf).” _14-April-1995_.
 
 ## 107th Congress
 
@@ -63,13 +63,13 @@
 
 **Successful legislative actions**
 
-* Appropriations: [S. Rept. 110-89](https://www.congress.gov/congressional-report/110th-congress/senate-report/89/1); [H. Rept. 110-198](https://www.congress.gov/congressional-report/110th-congress/house-report/198/1); [Public Law 110-161](https://www.gpo.gov/fdsys/pkg/PLAW-110publ161/pdf/PLAW-110publ161.pdf). Provided additional funding for GAO's technology assessment program and made it permanent.
+* Appropriations: [S. Rept. 110-89](https://www.congress.gov/congressional-report/110th-congress/senate-report/89/1); [H. Rept. 110-198](https://www.congress.gov/congressional-report/110th-congress/house-report/198/1). Provided additional funding for GAO's technology assessment program and made it permanent. See: [Public Law 110-161](https://www.gpo.gov/fdsys/pkg/PLAW-110publ161/pdf/PLAW-110publ161.pdf). _Enacted 26-Dec-2007_.
 
 ## 111th Congress
 
 **Letters to Congress**
 
-* Union of Concerned Scientists, Sunlight Foundation, et al., “[Ninety Diverse Organizations Support Restoring the OTA](https://www.ucsusa.org/sites/default/files/legacy/assets/documents/scientific_integrity/OTA-sign-on-letter-1.pdf),” May 7, 2010.  
+* Union of Concerned Scientists, Sunlight Foundation, et al., “[Ninety Diverse Organizations Support Restoring the OTA](https://www.ucsusa.org/sites/default/files/legacy/assets/documents/scientific_integrity/OTA-sign-on-letter-1.pdf).” _7-May-2010_.  
 
 ## 112th Congress
 
@@ -88,15 +88,15 @@
 **Unsuccessful legislative actions**
 
 * [H.Amndt.1171 to H.R.5325](https://www.congress.gov/amendment/114th-congress/house-amendment/1171). _Vote 10-Jun-2016; Failed 179 - 223_.
-* [H.Res.605](https://www.congress.gov/bill/114th-congress/house-resolution/605)
+* [H.Res.605](https://www.congress.gov/bill/114th-congress/house-resolution/605).
 
 ## 115th Congress
 
 **Pending legislative actions**
 
 * Appropriations: [S. Rept. 115-274](https://www.congress.gov/congressional-report/115th-congress/senate-report/274/1); [H. Rept. 115-697](https://www.congress.gov/congressional-report/115th-congress/house-report/697/1). Directed a NAPA study and expansion of GAO's tech assessment program.
-* [S.3357 - Anti-Corruption and Public Integrity Act, 115th Congress](https://www.congress.gov/bill/115th-congress/senate-bill/3357)
-* [H.Res.849, 115th Congress](https://www.congress.gov/bill/115th-congress/house-resolution/849)
+* [S.3357 - Anti-Corruption and Public Integrity Act, 115th Congress](https://www.congress.gov/bill/115th-congress/senate-bill/3357).
+* [H.Res.849, 115th Congress](https://www.congress.gov/bill/115th-congress/house-resolution/849).
 
 **Unsuccessful legislative actions**
 
@@ -105,8 +105,8 @@
 
 **Hearings**
 
-* House Appropriations Committee, Subcommittee on the Legislative Branch, "[FY 2019 Legislative Branch Member Day and Outside Witness Hearing](https://appropriations.house.gov/calendar/eventsingle.aspx?EventID=395231)," April 17, 2018. 
+* House Appropriations Committee, Subcommittee on the Legislative Branch, "[FY 2019 Legislative Branch Member Day and Outside Witness Hearing](https://appropriations.house.gov/calendar/eventsingle.aspx?EventID=395231)." _17-April 17-2018_. 
 
 **Letters to Congress**
 
-*   R Street Institute, Lincoln Network, et al., “[Re: Enhancing Congressional Capacity on Technology Policy,](https://www.rstreet.org/2018/05/21/re-enhancing-congressional-capacity-on-technology-policy/)” May 21, 2018.
+*   R Street Institute, Lincoln Network, et al., “[Re: Enhancing Congressional Capacity on Technology Policy,](https://www.rstreet.org/2018/05/21/re-enhancing-congressional-capacity-on-technology-policy/).” _21-May-2018_.
