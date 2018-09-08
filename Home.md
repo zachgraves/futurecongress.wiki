@@ -4,11 +4,11 @@ Welcome to the [FutureCongress](http://www.futurecongress.org) wiki!
 
 Click on one of the sections below for links and resources on technology assessment.
 
-### [Research](https://github.com/zachgraves/futurecongress/wiki/Research-on-technology-assessment)
+### [Research](https://github.com/zachgraves/futurecongress/wiki/Technology-assessment:Research)
 
-### [Media coverage](https://github.com/zachgraves/futurecongress/wiki/Media-coverage-about-technology-assessment)
+### [Media coverage](https://github.com/zachgraves/futurecongress/wiki/Technology-assessment:-Media-coverage)
 
-### [Legislative activity](https://github.com/zachgraves/futurecongress/wiki/Legislative-activity-on-technology-assessment)
+### [Legislative activity](https://github.com/zachgraves/futurecongress/wiki/Technology-assessment:-Legislative-activity)
 
 # Congressional fellowships
 
