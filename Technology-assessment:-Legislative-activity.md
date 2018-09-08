@@ -75,19 +75,19 @@
 
 **Unsuccessful legislative actions**
 
-* [H.Amdt.711 to H.R.2551 (Failed 176 - 235)](https://www.congress.gov/amendment/112th-congress/house-amendment/711)
+* [H.Amdt.711 to H.R.2551](https://www.congress.gov/amendment/112th-congress/house-amendment/711). _Vote 22-Jul-2011; Failed 176 - 235_.
 
 ## 113th Congress
 
 **Unsuccessful legislative actions**
 
-* [H.Amdt.649 to H.R.4487 (Failed 164 - 248)](https://www.congress.gov/amendment/113th-congress/house-amendment/649)
+* [H.Amdt.649 to H.R.4487](https://www.congress.gov/amendment/113th-congress/house-amendment/649). _Vote: 1-May-2014; Failed 164 - 248_.
 
 ## 114th Congress
 
 **Unsuccessful legislative actions**
 
-* [H.Amndt.1171 to H.R.5325 (Failed 179 - 223)](https://www.congress.gov/amendment/114th-congress/house-amendment/1171)
+* [H.Amndt.1171 to H.R.5325](https://www.congress.gov/amendment/114th-congress/house-amendment/1171). _Vote 10-Jun-2016; Failed 179 - 223_.
 * [H.Res.605](https://www.congress.gov/bill/114th-congress/house-resolution/605)
 
 ## 115th Congress
@@ -100,8 +100,8 @@
 
 **Unsuccessful legislative actions**
 
-* [H.Amdt.219 to H.R.3219 (Failed 191 - 236)](https://www.congress.gov/amendment/115th-congress/house-amendment/219)
-* [H.Amdt.761 to H.R.5895 (Failed 195 - 217)](https://www.congress.gov/amendment/115th-congress/house-amendment/761)
+* [H.Amdt.219 to H.R.3219](https://www.congress.gov/amendment/115th-congress/house-amendment/219). _Vote: 26-Jul-2017 ; Failed 191 - 236_.
+* [H.Amdt.761 to H.R.5895](https://www.congress.gov/amendment/115th-congress/house-amendment/761). _Vote: 8-Jun-2018; Failed 195 - 217_.
 
 **Hearings**
 
