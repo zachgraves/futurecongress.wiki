@@ -16,4 +16,4 @@ Click on one of the sections below for links and resources on technology assessm
 
 # Congressional capacity
 
-### [Resources](https://github.com/zachgraves/futurecongress/wiki/Resources-on-congressional-capacity)
+### [Resources on congressional capacity](https://github.com/zachgraves/futurecongress/wiki/Resources-on-congressional-capacity)
