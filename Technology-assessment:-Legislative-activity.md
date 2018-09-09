@@ -48,9 +48,19 @@
 
 **Successful legislative actions**
 
+* [H.R. 2920 - Veterans Health Care Amendments of 1983](https://www.govtrack.us/congress/bills/98/hr2920/text). Requires the OTA Director to submit a report on veterans' health care programs. _Enacted 21-Nov-1983_.
+* Appropriations: [H.R. 3069 - Supplemental Appropriations Act, 1983](). Provides supplemental funding of $165,000 for OTA. _Enacted 30-July-1983_.
+* Appropriations: [H.R. 3135 - Congressional Operations Appropriation Act, 1984](https://www.govtrack.us/congress/bills/98/hr3135). Funding for OTA of $14,653,000. _Enacted 14-July-1983_.
+* Appropriations: [H.R. 6040 - Second Supplemental Appropriations Act, 1984](). Provides supplemental funding of $178,000 for OTA. _Enacted 22-Aug-1984_.
+* Appropriations: [H.R. 5753 - Legislative Branch Appropriation Act, 1985](). Funding for OTA of $15,549,000. _Enacted 17-July-1984_.
+* [](). _Enacted _.
+
 ## 99th Congress
 
 **Successful legislative actions**
+
+* [](). _Enacted _.
+* [](). _Enacted _.
 
 
 ## 104th Congress
