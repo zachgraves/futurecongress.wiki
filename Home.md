@@ -12,6 +12,8 @@ Click on one of the sections below for links and resources on technology assessm
 
 ### [Agency reports and documents](https://github.com/zachgraves/futurecongress/wiki/Agency-reports-and-documents)
 
+### [Global TA institutions](https://github.com/zachgraves/futurecongress/wiki/Technology-assessment:-Global-institutions)
+
 # Congressional fellowships
 
 ### [List of congressional fellowships](https://github.com/zachgraves/futurecongress/wiki/List-of-congressional-fellowships)
