@@ -55,12 +55,62 @@
 * Appropriations: [H.R. 5753 - Legislative Branch Appropriation Act, 1985](). Funding for OTA of $15,549,000. _Enacted 17-July-1984_.
 * [](). _Enacted _.
 
+
 ## 99th Congress
 
 **Successful legislative actions**
 
 * [](). _Enacted _.
 * [](). _Enacted _.
+* [](). Provides supplemental funding of  for OTA. _Enacted _.
+* [](). Provides supplemental funding of  for OTA. _Enacted _.
+* [](). Funding for OTA of  . _Enacted _.
+* [](). Funding for OTA of  . _Enacted _.
+
+
+## 100th Congress
+
+**Successful legislative actions**
+
+* [](). _Enacted _.
+* [](). _Enacted _.
+* [](). Provides supplemental funding of  for OTA. _Enacted _.
+* [](). Provides supplemental funding of  for OTA. _Enacted _.
+* [](). Funding for OTA of  . _Enacted _.
+* [](). Funding for OTA of  . _Enacted _.
+
+## 101st Congress
+
+**Successful legislative actions**
+
+* [](). _Enacted _.
+* [](). _Enacted _.
+* [](). Provides supplemental funding of  for OTA. _Enacted _.
+* [](). Provides supplemental funding of  for OTA. _Enacted _.
+* [](). Funding for OTA of  . _Enacted _.
+* [](). Funding for OTA of  . _Enacted _.
+
+## 102nd Congress
+
+**Successful legislative actions**
+
+* [](). _Enacted _.
+* [](). _Enacted _.
+* [](). Provides supplemental funding of  for OTA. _Enacted _.
+* [](). Provides supplemental funding of  for OTA. _Enacted _.
+* [](). Funding for OTA of  . _Enacted _.
+* [](). Funding for OTA of  . _Enacted _.
+
+## 103rd Congress
+
+**Successful legislative actions**
+
+* [](). _Enacted _.
+* [](). _Enacted _.
+* [](). Provides supplemental funding of  for OTA. _Enacted _.
+* [](). Provides supplemental funding of  for OTA. _Enacted _.
+* [](). Funding for OTA of  . _Enacted _.
+* [](). Funding for OTA of  . _Enacted _.
 
 
 ## 104th Congress
