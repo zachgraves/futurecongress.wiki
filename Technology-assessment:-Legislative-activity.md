@@ -55,7 +55,6 @@ List of legislative actions related to technology assessment in the United State
 * Appropriations: [H.R. 5753 - Legislative Branch Appropriation Act, 1985](). Funding for OTA of $15,549,000. _Enacted 17-July-1984_.
 * [H.R. 4170 - Deficit Reduction Act of 1984](https://www.govtrack.us/congress/bills/98/hr4170/). Requires the OTA Director to conduct a study of physician reimbursement under medicare. _Enacted 18-July-1984_.
 
-
 ## 99th Congress
 
 **Successful legislative actions**
@@ -81,12 +80,12 @@ List of legislative actions related to technology assessment in the United State
 
 **Successful legislative actions**
 
+* Appropriations: [H.R. 3014 - Legislative Branch Appropriations Act, 1990](https://www.govtrack.us/congress/bills/101/hr3014). Funding for OTA of $18,900,000. _Enacted 21-Nov-1989_.
+* Appropriations: [H.R. 5399 - Legislative Branch Appropriations Act, 1991](https://www.govtrack.us/congress/bills/101/hr5399). Funding for OTA of $19,557,000. _Enacted 5-Nov-1990_.
 * [H.R. 7 - Carl D. Perkins Vocational and Applied Technology Education Act Amendments of 1990]()https://www.govtrack.us/congress/bills/101/hr7/text. Directs OTA to conduct a study of education programs. _Enacted 25-Sept-1990_.
-* [](). _Enacted _.
-* [](). Provides supplemental funding of  for OTA. _Enacted _.
-* [](). Provides supplemental funding of  for OTA. _Enacted _.
-* [](). Funding for OTA of  . _Enacted _.
-* [](). Funding for OTA of  . _Enacted _.
+* [S. 933 - Americans with Disabilities Act of 1990](https://www.govtrack.us/congress/bills/101/s933). Directs OTA to establish and advisory committee and conduct a study on access needs of individuals with disabilities to buses. _Enacted 26-July-1990_.
+* [H.R. 4793 - Small Business Administration Reauthorization and Amendments Act of 1990](https://www.govtrack.us/congress/bills/101/hr4793). Directs OTA to conduct a study of the effects of deregulation on the economic vitality of rural areas. _Enacted 15-Nov-1990_.
+* [S. 2830 - Food, Agriculture, Conservation, and Trade Act of 1990](https://www.govtrack.us/congress/bills/101/s2830/text). Directs OTA to conduct a study on the costs and benefits of establishing a national digital library system. _Enacted 28-Nov-1990_.
 
 ## 102nd Congress
 
