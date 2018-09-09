@@ -53,7 +53,7 @@
 * Appropriations: [H.R. 3135 - Congressional Operations Appropriation Act, 1984](https://www.govtrack.us/congress/bills/98/hr3135). Funding for OTA of $14,653,000. _Enacted 14-July-1983_.
 * Appropriations: [H.R. 6040 - Second Supplemental Appropriations Act, 1984](). Provides supplemental funding of $178,000 for OTA. _Enacted 22-Aug-1984_.
 * Appropriations: [H.R. 5753 - Legislative Branch Appropriation Act, 1985](). Funding for OTA of $15,549,000. _Enacted 17-July-1984_.
-* [](). _Enacted _.
+* [H.R. 4170 - Deficit Reduction Act of 1984](https://www.govtrack.us/congress/bills/98/hr4170/). Requires the OTA Director to conduct a study of physician reimbursement under medicare. _Enacted 18-July-1984_.
 
 
 ## 99th Congress
