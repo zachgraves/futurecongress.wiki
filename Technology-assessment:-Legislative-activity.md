@@ -18,7 +18,22 @@
 **Successful legislative actions**
 
 * [H.R. 11804](https://www.govtrack.us/congress/bills/94/hr11804). Includes directive for OTA to conduct a study of the Federal Railroad Safety Act of 1970. _Enacted 8-Jul-1976_.
-* Appropriations: [H.R. 13172](https://www.govtrack.us/congress/bills/94/hr13172). Supplements OTA budget by $93,000. _Enacted 1-Jul-1976_.
+* Appropriations: [H.R. 13172](https://www.govtrack.us/congress/bills/94/hr13172). Provides supplemental funding for OTA of $93,000. _Enacted 1-Jul-1976_.
+
+## 95th Congress
+
+**Successful legislative actions**
+
+* Appropriations: [H.R. 7932](https://www.govtrack.us/congress/bills/95/hr7932). Funding for OTA of $7,400,000. _Enacted 5-Aug-1977_.
+* Appropriations: [H.R. 12935](https://www.govtrack.us/congress/bills/95/hr12935). Funding for OTA of $$9,700,000. _Enacted 3-Sept–1978_.
+* [S. 2052](https://www.govtrack.us/congress/bills/95/s2052/text). Extends Capitol Police protection to OTA offices. _Enacted 13-Nov-1977_.
+
+## 96th Congress
+
+**Successful legislative actions**
+
+* Appropriations: [H.J.Res. 412](https://www.govtrack.us/congress/bills/96/hjres412). Funding for OTA of $11,000,000. See: [Public Law 96-86](https://www.gpo.gov/fdsys/pkg/STATUTE-93/pdf/STATUTE-93-Pg656.pdf). Provides supplemental funding of $199,000 for OTA. _Enacted 12-Oct-1979_.
+* Appropriations: [H.R. 7542 - Supplemental Appropriations and Rescission Act of 1980](https://www.govtrack.us/congress/bills/96/hr7542). _Enacted 8-July-1980_.
 
 ## 104th Congress
 
