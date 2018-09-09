@@ -194,7 +194,7 @@ List of legislative actions related to technology assessment in the United State
 **Pending legislative actions**
 
 * Appropriations: [S. Rept. 115-274](https://www.congress.gov/congressional-report/115th-congress/senate-report/274/1). Directed a study by NAPA on technology assessment administered by GAO, as well as the expansion of GAO's tech assessment program. _Published 14-June-2018_.
-* [H. Rept. 115-697](https://www.congress.gov/congressional-report/115th-congress/house-report/697/1). Directed a study by NAPA or similar entity on technology assessment administered by CRS. _Published 21-May-2018_.
+* [H. Rept. 115-696](https://www.congress.gov/congressional-report/115th-congress/house-report/696). Directed a study by NAPA or similar entity on technology assessment administered by CRS. _Published 21-May-2018_.
 * [S.3357 - Anti-Corruption and Public Integrity Act](https://www.congress.gov/bill/115th-congress/senate-bill/3357). _Introduced 21-Aug-2018_.
 * [H.Res.849](https://www.congress.gov/bill/115th-congress/house-resolution/849). _Introduced 26-Apr-2018_.
 
