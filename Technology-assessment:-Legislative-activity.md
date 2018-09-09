@@ -60,13 +60,13 @@
 
 **Successful legislative actions**
 
-* [](). _Enacted _.
-* [](). _Enacted _.
-* [](). Provides supplemental funding of  for OTA. _Enacted _.
-* [](). Provides supplemental funding of  for OTA. _Enacted _.
-* [](). Funding for OTA of  . _Enacted _.
-* [](). Funding for OTA of  . _Enacted _.
-
+* [H.R. 2100 - Food Security Act of 1985](https://www.govtrack.us/congress/bills/99/hr2100). Directs OTA to conduct a study of grain export quality standards and grain handling practices. _Enacted 23-Dec-1985_.
+* [S. 1744 - State Comprehensive Mental Health Services Plan Act of 1986](https://www.govtrack.us/congress/bills/99/s1744). Directs OTA Director to appoint 15 member Advisory Panel on Alzheimer's Disease. _Enacted 14-Nov-1986_.
+* Appropriations: [H.R. 2577 - Supplemental Appropriations Act, 1985](https://www.govtrack.us/congress/bills/99/hr2577). Provides supplemental funding of $120,000 for OTA. _Enacted 15-Aug-1985_.
+* [H.R. 2942 - Legislative Branch Appropriations Act, 1986](https://www.govtrack.us/congress/bills/99/hr2942). Funding for OTA of $15,300,000. _Enacted 13-Nov-1985_.
+* [H.R. 3128 - Consolidated Omnibus Budget Reconciliation Act of 1985](https://www.govtrack.us/congress/bills/99/hr3128). Directs OTA Director to appoint 11 member Physician Payment Review Commission. _Enacted 17-Apr-1986_.
+* [H.J.Res. 465 - Ethics in Government Act Amendments of 1985](https://www.govtrack.us/congress/bills/99/hjres465). Provides $700,000 for OTA to conduct a classified study on the Strategic Defense Initiative Program. _Enacted 19-Dec-1985_.
+* [H.R. 5300 - Omnibus Budget Reconciliation Act of 1986](https://www.govtrack.us/congress/bills/99/hr5300). Directs OTA Director to appoint 2 additional members of the Physician Payment Review Commission. _Enacted 21-Oct-1986_.
 
 ## 100th Congress
 
