@@ -2,7 +2,7 @@
 * United Kingdom: [Parliamentary Office of Science and Technology (POST)](https://www.parliament.uk/post)
 * Switzerland: [Centre for technology Assessment (TA-SWISS)](https://en.wikipedia.org/wiki/Centre_for_Technology_Assessment_TA-SWISS)
 * Austria: [Institute of Technology Assessment (ITA)](https://en.wikipedia.org/wiki/Institute_of_Technology_Assessment)
-* Germany: [Institute for Technology Assessment and Systems Analysis (ITAS)](https://en.wikipedia.org/wiki/Institute_for_Technology_Assessment_and_Systems_Analysis)
+* Germany: [Institute for Technology Assessment and Systems Analysis (ITAS)](https://en.wikipedia.org/wiki/Institute_for_Technology_Assessment_and_Systems_Analysis) and [Office of Technology Assessment at the German Parliament (TAB)](http://www.tab-beim-bundestag.de/en/)
 * Norway: [Norwegian Board of Technology](https://teknologiradet.no/english/)
 * Denmark: [Danish Board of Technology Foundation](http://www.tekno.dk/)
 * Netherlands: [Rathenau Institute](https://www.knaw.nl/en/institutes/rathenau-instituut)
