@@ -85,14 +85,12 @@ List of legislative actions related to technology assessment in the United State
 * [H.R. 7 - Carl D. Perkins Vocational and Applied Technology Education Act Amendments of 1990]()https://www.govtrack.us/congress/bills/101/hr7/text. Directs OTA to conduct a study of education programs. _Enacted 25-Sept-1990_.
 * [S. 933 - Americans with Disabilities Act of 1990](https://www.govtrack.us/congress/bills/101/s933). Directs OTA to establish and advisory committee and conduct a study on access needs of individuals with disabilities to buses. _Enacted 26-July-1990_.
 * [H.R. 4793 - Small Business Administration Reauthorization and Amendments Act of 1990](https://www.govtrack.us/congress/bills/101/hr4793). Directs OTA to conduct a study of the effects of deregulation on the economic vitality of rural areas. _Enacted 15-Nov-1990_.
-* [S. 2830 - Food, Agriculture, Conservation, and Trade Act of 1990](https://www.govtrack.us/congress/bills/101/s2830/text). Directs OTA to conduct a study on the costs and benefits of establishing a national digital library system. _Enacted 28-Nov-1990_.
+* [S. 2830 - Food, Agriculture, Conservation, and Trade Act of 1990](https://www.govtrack.us/congress/bills/101/s2830/text). Directs OTA to conduct a study on the costs and benefits of establishing a national digital library system (repealed by [Public Law 104-127](https://www.govtrack.us/congress/bills/104/hr2854)). _Enacted 28-Nov-1990_.
 
 ## 102nd Congress
 
 **Successful legislative actions**
 
-* Appropriations: [](). Provides supplemental funding of  for OTA. _Enacted _.
-* Appropriations: [](). Provides supplemental funding of  for OTA. _Enacted _.
 * Appropriations: [H.R. 2506 - Legislative Branch Appropriations Act, 1992](https://www.govtrack.us/congress/bills/102/hr2506). Funding for OTA of $21,025,000. _Enacted 14-Aug-1991_.
 * Appropriations: [H.R. 5427 - Legislative Branch Appropriations Act, 1993](https://www.govtrack.us/congress/bills/102/hr5427). Funding for OTA of $21,025,000. _Enacted 6-Oct-1992_.
 * [H.R. 2100 - National Defense Authorization Act for Fiscal Years 1992 and 1993](https://www.govtrack.us/congress/bills/102/hr2100). Directs OTA to study effects of regulations under section 2372 of title 10. _Enacted 5-Dec-1990_.
@@ -112,7 +110,7 @@ List of legislative actions related to technology assessment in the United State
 ## 104th Congress
 
 **Successful legislative actions**
-* [H.R.2492](https://www.congress.gov/bill/104th-congress/house-bill/2492/text) - Legislative Branch Appropriations Act, 1996. Eliminates funding for OTA. See: [Public Law 104–53](https://www.congress.gov/104/plaws/publ53/PLAW-104publ53.pdf). _Enacted 19-Nov-1995_.
+* Appropriations: [H.R.2492](https://www.congress.gov/bill/104th-congress/house-bill/2492/text) - Legislative Branch Appropriations Act, 1996. Eliminates funding for OTA except for $3,615,000 to conduct orderly closure of the office. See: [Public Law 104–53](https://www.congress.gov/104/plaws/publ53/PLAW-104publ53.pdf). _Enacted 19-Nov-1995_.
 
 **Unsuccessful legislative actions**
 * [H.Amdt.451 to H.Amdt.450 (Amends H.R.1854)](https://www.congress.gov/amendment/104th-congress/house-amendment/451). An amendment, offered as a substitute to the Fazio amendment to reduce the appropriation for the Library of Congress by $15 million and to increase the appropriation for the Congressional Research Service by an equal amount, to enable CRS to assume the functions of the Office of Technology Assessment. _Vote 21-Jun-1995; Agreed 228 - 201_.
