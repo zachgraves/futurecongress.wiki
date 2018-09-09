@@ -1,6 +1,6 @@
 * European Union: [European Technology Assessment Group](https://en.wikipedia.org/wiki/European_Technology_Assessment_Group) and [Science and Technology Options Assessment (STOA)](http://www.europarl.europa.eu/stoa/en/home/highlights)
 * United Kingdom: [Parliamentary Office of Science and Technology (POST)](https://www.parliament.uk/post)
-* Switzerland: [Centre for technology Assessment TA-SWISS](https://en.wikipedia.org/wiki/Centre_for_Technology_Assessment_TA-SWISS)
+* Switzerland: [Centre for technology Assessment (TA-SWISS)](https://en.wikipedia.org/wiki/Centre_for_Technology_Assessment_TA-SWISS)
 * Austria: [Institute of Technology Assessment (ITA)](https://en.wikipedia.org/wiki/Institute_of_Technology_Assessment)
 * Germany: [Institute for Technology Assessment and Systems Analysis (ITAS)](https://en.wikipedia.org/wiki/Institute_for_Technology_Assessment_and_Systems_Analysis)
 * Norway: [Norwegian board of technology](https://teknologiradet.no/english/)
