@@ -103,7 +103,6 @@ List of legislative actions related to technology assessment in the United State
 
 * Appropriations: [H.R. 2348 - Legislative Branch Appropriations Act, 1994](https://www.govtrack.us/congress/bills/103/hr2348). Funding for OTA of $21,315,000. _Enacted 11-Aug-1993_.
 * Appropriations: [H.R. 4454 - Legislative Branch Appropriations Act, 1995](https://www.govtrack.us/congress/bills/103/hr4454). Funding for OTA of $21,970,000. _Enacted 22-July-1994_.
-* [](). _Enacted _.
 * [S. 1614 - Better Nutrition and Health for Children Act of 1994](https://www.govtrack.us/congress/bills/103/s1614). Directs OTA and GAO to conduct a study on the use of private food establishments and caterers by schools that participate in the school lunch program. _Enacted 2-Nov-1994_.
 * [H.R. 5252 - Social Security Act Amendments of 1994](https://www.govtrack.us/congress/bills/103/hr5252). Directs OTA to conduct a study on organ procurement agencies. _Enacted 31-Oct-1994_.
 
@@ -142,7 +141,8 @@ List of legislative actions related to technology assessment in the United State
 
 **Unsuccessful legislative actions**
 
-* [H.R.125](https://www.congress.gov/bill/108th-congress/house-bill/125)
+* [H.R.125](https://www.congress.gov/bill/108th-congress/house-bill/125). _Introduced 7-Jan-2003_.
+* [H.R.4670 - To provide for the establishment of a Center for Scientific and Technical Assessment](https://www.congress.gov/bill/108th-congress/house-bill/4670). _Introduced 23-June-2004_.
 
 ## 109th Congress
 
