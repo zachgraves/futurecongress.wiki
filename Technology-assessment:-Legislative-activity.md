@@ -1,3 +1,5 @@
+List of legislative actions related to technology assessment in the United States Congress. Note that incidental mentions of OTA may be excluded (e.g. the OTA Director is asked to lend non-specific assistance, OTA is mentioned with other legislative agencies, and so forth).
+
 ## 92nd Congress
 
 **Successful legislative actions**
@@ -79,7 +81,7 @@
 
 **Successful legislative actions**
 
-* [](). _Enacted _.
+* [H.R. 7 - Carl D. Perkins Vocational and Applied Technology Education Act Amendments of 1990]()https://www.govtrack.us/congress/bills/101/hr7/text. Directs OTA to conduct a study of education programs. _Enacted 25-Sept-1990_.
 * [](). _Enacted _.
 * [](). Provides supplemental funding of  for OTA. _Enacted _.
 * [](). Provides supplemental funding of  for OTA. _Enacted _.
