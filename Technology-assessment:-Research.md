@@ -3,7 +3,6 @@ Research papers, books and other major publications about technology assessment.
 **Pre-OTA**
 
 *   “[A Study of Technology Assessment for the House Committee on Science and Astronautics](https://www.amazon.com/Study-Technology-Assessment-Committee-Engineering/dp/B000KXMDZ2/)” National Academy of Engineering, July, 1969.
-
 *   “[Technology: Process of Assessment and Choice for the House Committee on Science and Astronautics,](https://www.amazon.com/Technology-Assessment-National-Academy-Science/dp/B000J9Y3XC)” National Academy of Sciences, July, 1969.
 
 **Peri-OTA**
@@ -13,23 +12,15 @@ Research papers, books and other major publications about technology assessment.
 **Post-OTA**
 
 *   Zach Graves and Kevin Kosar, “[Bring in the Nerds: Reviving the Office of Technology Assessment](https://2o9ub0417chl2lg6m43em6psi2i-wpengine.netdna-ssl.com/wp-content/uploads/2018/04/Final-128-1.pdf),” R Street Institute, January 2018.
-
 *   Adam Keiper, “[Science and Congress](https://www.thenewatlantis.com/publications/science-and-congress),” The New Atlantis, Fall 2004-Winter 2005.
-
 *   Richard Sclove, “[Reinventing Technology Assessment,](http://www.loka.org/documents/reinventingtechnologyassessment1.pdf)” Woodrow Wilson International Center for Scholars, April 2010.
-
 *   Peter Blair, [Congress’s Own Think Tank](https://www.amazon.com/Congresss-Own-Think-Tank-Technology/dp/1137360895/) (New York: Palgrave Pivot, 2013).
-
 *   Bruce Bimber, [The Politics of Expertise in Congress](https://www.amazon.com/Politics-Expertise-Congress-Technology-Assessment/dp/079143060X) (New York: SUNY Press, 1996).
-
 *   M. Granger Morgan and Jon Peha, [Science and Technology Advice for Congress](https://www.amazon.com/Science-Technology-Advice-Congress-Granger/dp/1891853740) (New York: RFF Press, 2003).
-
 *   Alexandra Givens and Aaron Fluitt, “[Improving Tech Expertise in Congress,](https://georgetown.app.box.com/s/2dt0lq0tb6p7kqdf68c7plwewseg3hxs)” Institute for Technology Law and Policy at Georgetown Law, August 9, 2018.
-
 *   Jathan Sadowski, “[Office of Technology Assessment: History, Implementation, and Participatory Critique](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2555364),” Technology in Society, January 1, 2015.
-
 *   Genevieve J. Knezo, “[Technology Assessment in Congress: History and Legislative Options](https://www.everycrsreport.com/reports/RS21586.html),” Congressional Research Service, August 21, 2006. 
-
-* Zach Graves, [Testimony before the U.S. House of Representatives, Committee on Appropriations, Legislative Branch Subcommittee](https://www.rstreet.org/2018/04/17/zach-graves-testimony-before-the-u-s-house-of-representatives-committee-on-appropriations-legislative-branch-subcommittee/), April 17, 2018
+* Zach Graves, [Testimony before the U.S. House of Representatives, Committee on Appropriations, Legislative Branch Subcommittee](https://www.rstreet.org/2018/04/17/zach-graves-testimony-before-the-u-s-house-of-representatives-committee-on-appropriations-legislative-branch-subcommittee/). _17-Apr-2018_.
+* Jack Clark, [Testimony before the House Oversight & Government Reform Committee Subcommittee on Information Technology](https://oversight.house.gov/wp-content/uploads/2018/04/Clark-OpenAI-Statement-AI-III-4-18.pdf). _19-Apr-2018_.
 
  
