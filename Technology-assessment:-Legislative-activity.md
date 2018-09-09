@@ -35,6 +35,24 @@
 * Appropriations: [H.J.Res. 412](https://www.govtrack.us/congress/bills/96/hjres412). Funding for OTA of $11,000,000. See: [Public Law 96-86](https://www.gpo.gov/fdsys/pkg/STATUTE-93/pdf/STATUTE-93-Pg656.pdf). Provides supplemental funding of $199,000 for OTA. _Enacted 12-Oct-1979_.
 * Appropriations: [H.R. 7542 - Supplemental Appropriations and Rescission Act of 1980](https://www.govtrack.us/congress/bills/96/hr7542). _Enacted 8-July-1980_.
 
+## 97th Congress
+
+**Successful legislative actions**
+
+* Appropriations: [H.R. 3512 - Supplemental Appropriations and Recission Act, 1981](https://www.govtrack.us/congress/bills/97/hr3512). Funding for OTA of $15,400,000. _Enacted 5-June-1981_.
+* Appropriations: [H.J.Res. 325](https://www.govtrack.us/congress/bills/97/hjres325). Funding for OTA of $12,019,000. _Enacted 1-Oct-1981_.
+* Appropriations: [H.R. 6863 - Supplemental Appropriations Act, 1982](https://www.govtrack.us/congress/bills/97/hr6863). Provides supplemental funding of $150,000 for OTA. _Enacted 10-Sept-1982_.
+* [H.R. 6211 - Surface Transportation Assistance Act of 1982](https://www.govtrack.us/congress/bills/97/hr6211). Includes a directive for OTA to conduct a study of high speed ferryboat operation in the Caribbean Sea. _Enacted 6-Jan-1983_.
+
+## 98th Congress
+
+**Successful legislative actions**
+
+## 99th Congress
+
+**Successful legislative actions**
+
+
 ## 104th Congress
 
 **Successful legislative actions**
