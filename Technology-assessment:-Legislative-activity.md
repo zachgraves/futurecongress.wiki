@@ -1,5 +1,3 @@
-(Work in progress)
-
 ## 92nd Congress
 
 **Successful legislative actions**
@@ -72,12 +70,10 @@
 
 **Successful legislative actions**
 
-* [](). _Enacted _.
-* [](). _Enacted _.
-* [](). Provides supplemental funding of  for OTA. _Enacted _.
-* [](). Provides supplemental funding of  for OTA. _Enacted _.
-* [](). Funding for OTA of  . _Enacted _.
-* [](). Funding for OTA of  . _Enacted _.
+* Appropriations: [H.J.Res. 395](https://www.govtrack.us/congress/bills/100/hjres395). Funding for OTA of $16,901,000. _Enacted 22-Dec-1987_.
+* [H.R. 1827 - Supplemental Appropriations Act, 1987](https://www.govtrack.us/congress/bills/100/hr1827). Provides supplemental funding of $350,000 for OTA. _Enacted 11-July-1987_.
+* Appropriations: [H.R. 4587 - Legislative Branch Appropriations Act, 1989](https://www.govtrack.us/congress/bills/100/hr4587). Funding for OTA of $17,937,000. _Enacted 1-Oct-1988_.
+* [S. 2560 - Hunger Prevention Act of 1988](https://www.govtrack.us/congress/bills/100/s2560). Directs OTA to conduct a study and comparison of performance standards for nutrition assistance programs. _Enacted 19-Sept-1988_.
 
 ## 101st Congress
 
