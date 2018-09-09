@@ -135,7 +135,9 @@ List of legislative actions related to technology assessment in the United State
 
 **Unsuccessful legislative actions**
 
-* [H.R.2148](https://www.congress.gov/bill/107th-congress/house-bill/2148)
+* [H.R.2148](https://www.congress.gov/bill/107th-congress/house-bill/2148). _Introduced 13-June-2001_.
+* [S.1716](https://www.congress.gov/bill/107th-congress/senate-bill/1716). Proposal to create a Science and Technology Assessment Service in the legislative branch. _Introduced 15-Nov-2001_.
+* [H.R.4 - Energy Policy Act of 2002](https://www.congress.gov/bill/107th-congress/house-bill/4). Proposal to create a Science and Technology Assessment Service in the legislative branch. _Introduced 27-July-2001_.
 
 ## 108th Congress
 
@@ -143,6 +145,7 @@ List of legislative actions related to technology assessment in the United State
 
 * [H.R.125](https://www.congress.gov/bill/108th-congress/house-bill/125). _Introduced 7-Jan-2003_.
 * [H.R.4670 - To provide for the establishment of a Center for Scientific and Technical Assessment](https://www.congress.gov/bill/108th-congress/house-bill/4670). _Introduced 23-June-2004_.
+* [H.R.6](https://www.congress.gov/bill/108th-congress/house-bill/6/). Proposal to create a Science and Technology Assessment Service in the legislative branch. _Introduced 7-Apr-2003_.
 
 ## 109th Congress
 
@@ -155,6 +158,10 @@ List of legislative actions related to technology assessment in the United State
 **Successful legislative actions**
 
 * Appropriations: [S. Rept. 110-89](https://www.congress.gov/congressional-report/110th-congress/senate-report/89/1); [H. Rept. 110-198](https://www.congress.gov/congressional-report/110th-congress/house-report/198/1). Provided additional funding for GAO's technology assessment program and made it permanent. See: [Public Law 110-161](https://www.gpo.gov/fdsys/pkg/PLAW-110publ161/pdf/PLAW-110publ161.pdf). _Enacted 26-Dec-2007_.
+
+**Unsuccessful legislative actions**
+
+* * [S.2307](https://www.congress.gov/bill/110th-congress/senate-bill/2307). Proposal to create a Science and Technology Assessment Service in the legislative branch. _Introduced 5-Nov-2007_.
 
 ## 111th Congress
 
@@ -179,15 +186,15 @@ List of legislative actions related to technology assessment in the United State
 **Unsuccessful legislative actions**
 
 * [H.Amndt.1171 to H.R.5325](https://www.congress.gov/amendment/114th-congress/house-amendment/1171). _Vote 10-Jun-2016; Failed 179 - 223_.
-* [H.Res.605](https://www.congress.gov/bill/114th-congress/house-resolution/605).
+* [H.Res.605](https://www.congress.gov/bill/114th-congress/house-resolution/605). _Introduced 4-Feb-2016_.
 
 ## 115th Congress
 
 **Pending legislative actions**
 
-* Appropriations: [S. Rept. 115-274](https://www.congress.gov/congressional-report/115th-congress/senate-report/274/1); [H. Rept. 115-697](https://www.congress.gov/congressional-report/115th-congress/house-report/697/1). Directed a NAPA study and expansion of GAO's tech assessment program.
-* [S.3357 - Anti-Corruption and Public Integrity Act, 115th Congress](https://www.congress.gov/bill/115th-congress/senate-bill/3357).
-* [H.Res.849, 115th Congress](https://www.congress.gov/bill/115th-congress/house-resolution/849).
+* Appropriations: [S. Rept. 115-274](https://www.congress.gov/congressional-report/115th-congress/senate-report/274/1); [H. Rept. 115-697](https://www.congress.gov/congressional-report/115th-congress/house-report/697/1). Directed a study by NAPA and expansion of GAO's tech assessment program.
+* [S.3357 - Anti-Corruption and Public Integrity Act](https://www.congress.gov/bill/115th-congress/senate-bill/3357).
+* [H.Res.849]](https://www.congress.gov/bill/115th-congress/house-resolution/849).
 
 **Unsuccessful legislative actions**
 
