@@ -48,22 +48,22 @@ List of legislative actions related to technology assessment in the United State
 
 **Successful legislative actions**
 
-* [H.R. 2920 - Veterans Health Care Amendments of 1983](https://www.govtrack.us/congress/bills/98/hr2920/text). Requires the OTA Director to submit a report on veterans' health care programs. _Enacted 21-Nov-1983_.
 * Appropriations: [H.R. 3069 - Supplemental Appropriations Act, 1983](). Provides supplemental funding of $165,000 for OTA. _Enacted 30-July-1983_.
 * Appropriations: [H.R. 3135 - Congressional Operations Appropriation Act, 1984](https://www.govtrack.us/congress/bills/98/hr3135). Funding for OTA of $14,653,000. _Enacted 14-July-1983_.
 * Appropriations: [H.R. 6040 - Second Supplemental Appropriations Act, 1984](). Provides supplemental funding of $178,000 for OTA. _Enacted 22-Aug-1984_.
 * Appropriations: [H.R. 5753 - Legislative Branch Appropriation Act, 1985](). Funding for OTA of $15,549,000. _Enacted 17-July-1984_.
+* [H.R. 2920 - Veterans Health Care Amendments of 1983](https://www.govtrack.us/congress/bills/98/hr2920/text). Requires the OTA Director to submit a report on veterans' health care programs. _Enacted 21-Nov-1983_.
 * [H.R. 4170 - Deficit Reduction Act of 1984](https://www.govtrack.us/congress/bills/98/hr4170/). Requires the OTA Director to conduct a study of physician reimbursement under medicare. _Enacted 18-July-1984_.
 
 ## 99th Congress
 
 **Successful legislative actions**
 
-* [H.R. 2100 - Food Security Act of 1985](https://www.govtrack.us/congress/bills/99/hr2100). Directs OTA to conduct a study of grain export quality standards and grain handling practices. _Enacted 23-Dec-1985_.
-* [S. 1744 - State Comprehensive Mental Health Services Plan Act of 1986](https://www.govtrack.us/congress/bills/99/s1744). Directs OTA Director to appoint 15 member Advisory Panel on Alzheimer's Disease. _Enacted 14-Nov-1986_.
 * Appropriations: [H.R. 2577 - Supplemental Appropriations Act, 1985](https://www.govtrack.us/congress/bills/99/hr2577). Provides supplemental funding of $120,000 for OTA. _Enacted 15-Aug-1985_.
 * Appropriations: [H.R. 2942 - Legislative Branch Appropriations Act, 1986](https://www.govtrack.us/congress/bills/99/hr2942). Funding for OTA of $15,300,000. _Enacted 13-Nov-1985_.
 * [H.R. 3128 - Consolidated Omnibus Budget Reconciliation Act of 1985](https://www.govtrack.us/congress/bills/99/hr3128). Directs OTA Director to appoint 11 member Physician Payment Review Commission. _Enacted 17-Apr-1986_.
+* [H.R. 2100 - Food Security Act of 1985](https://www.govtrack.us/congress/bills/99/hr2100). Directs OTA to conduct a study of grain export quality standards and grain handling practices. _Enacted 23-Dec-1985_.
+* [S. 1744 - State Comprehensive Mental Health Services Plan Act of 1986](https://www.govtrack.us/congress/bills/99/s1744). Directs OTA Director to appoint 15 member Advisory Panel on Alzheimer's Disease. _Enacted 14-Nov-1986_.
 * [H.J.Res. 465 - Ethics in Government Act Amendments of 1985](https://www.govtrack.us/congress/bills/99/hjres465). Provides $700,000 for OTA to conduct a classified study on the Strategic Defense Initiative Program. _Enacted 19-Dec-1985_.
 * [H.R. 5300 - Omnibus Budget Reconciliation Act of 1986](https://www.govtrack.us/congress/bills/99/hr5300). Directs OTA Director to appoint 2 additional members of the Physician Payment Review Commission. _Enacted 21-Oct-1986_.
 
@@ -151,7 +151,7 @@ List of legislative actions related to technology assessment in the United State
 
 **Hearings**
 
-* House Committee on Science, “[Scientific and Technical Advice for the U.S. Congress](http://ota.fas.org/legislation/testimonyfull_7-25-06.pdf)," July 25, 2006.
+* House Committee on Science, “[Scientific and Technical Advice for the U.S. Congress](http://ota.fas.org/legislation/testimonyfull_7-25-06.pdf)." _25-July-2006_.
 
 ## 110th Congress
 
@@ -193,9 +193,10 @@ List of legislative actions related to technology assessment in the United State
 
 **Pending legislative actions**
 
-* Appropriations: [S. Rept. 115-274](https://www.congress.gov/congressional-report/115th-congress/senate-report/274/1); [H. Rept. 115-697](https://www.congress.gov/congressional-report/115th-congress/house-report/697/1). Directed a study by NAPA and expansion of GAO's tech assessment program.
-* [S.3357 - Anti-Corruption and Public Integrity Act](https://www.congress.gov/bill/115th-congress/senate-bill/3357).
-* [H.Res.849]](https://www.congress.gov/bill/115th-congress/house-resolution/849).
+* Appropriations: [S. Rept. 115-274](https://www.congress.gov/congressional-report/115th-congress/senate-report/274/1). Directed a study by NAPA on technology assessment administered by GAO, as well as the expansion of GAO's tech assessment program. _Published 14-June-2018_.
+* [H. Rept. 115-697](https://www.congress.gov/congressional-report/115th-congress/house-report/697/1). Directed a study by NAPA or similar entity on technology assessment administered by CRS. _Published 21-May-2018_.
+* [S.3357 - Anti-Corruption and Public Integrity Act](https://www.congress.gov/bill/115th-congress/senate-bill/3357). _Introduced 21-Aug-2018_.
+* [H.Res.849](https://www.congress.gov/bill/115th-congress/house-resolution/849). _Introduced 26-Apr-2018_.
 
 **Unsuccessful legislative actions**
 
