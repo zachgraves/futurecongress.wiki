@@ -107,6 +107,10 @@ List of legislative actions related to technology assessment in the United State
 * [S. 1614 - Better Nutrition and Health for Children Act of 1994](https://www.govtrack.us/congress/bills/103/s1614). Directs OTA and GAO to conduct a study on the use of private food establishments and caterers by schools that participate in the school lunch program. _Enacted 2-Nov-1994_.
 * [H.R. 5252 - Social Security Act Amendments of 1994](https://www.govtrack.us/congress/bills/103/hr5252). Directs OTA to conduct a study on organ procurement agencies. _Enacted 31-Oct-1994_.
 
+**Unsuccessful legislative actions**
+
+* [H.R. 3777 - Office of Technology Assessment Termination Act](https://www.govtrack.us/congress/bills/103/hr3777/text). _Introduced 2-Feb-1994_.
+
 ## 104th Congress
 
 **Successful legislative actions**
@@ -118,7 +122,7 @@ List of legislative actions related to technology assessment in the United State
 * [H.Amdt.453 to H.Amdt.452 (Amends H.R.1854)](https://www.congress.gov/amendment/104th-congress/house-amendment/453/actions). _On agreeing to the Houghton amendment (A008) Agreed to without objection 20-Jun-1995_.
 * [H.Amdt.452 to H.R.1854](https://www.congress.gov/amendment/104th-congress/house-amendment/452). An amendment, as amended by the Houghton amendment, to reduce the appropriation for the Library of Congress by $15 million and to increase the appropriation for the Congressional Research Service by an equal amount, to enable CRS to assume the functions of the Office of Technology Assessment. The amendment is identical to amendment No. 5, as amended by amendment No. 6, on which the proceedings of June 21, 1995 were vacated. _Vote 22-Jun-1995; Agreed 220 - 204_.
 * [S.Amdt.1808 to H.R.1854](https://www.congress.gov/amendment/104th-congress/senate-amendment/1808). To restore funding to the Office of Technology Assessment. _Vote 20-July-1995; Motion to table agreed 54-45_.
-* [H.R.1854](https://www.congress.gov/bill/104th-congress/house-bill/1854) - Legislative Branch Appropriations Act, 1996. _Vetoed 3-Oct-1995_.
+* [H.R.1854](https://www.govtrack.us/congress/bills/104/hr1854) - Legislative Branch Appropriations Act, 1996. _Vetoed 3-Oct-1995_.
 
 **Hearings**
 
