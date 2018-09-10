@@ -21,6 +21,7 @@ Research papers, books and other major publications about technology assessment.
 *   Jathan Sadowski, “[Office of Technology Assessment: History, Implementation, and Participatory Critique](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2555364),” Technology in Society, January 1, 2015.
 *   Genevieve J. Knezo, “[Technology Assessment in Congress: History and Legislative Options](https://www.everycrsreport.com/reports/RS21586.html),” Congressional Research Service, August 21, 2006. 
 * Zach Graves, [Testimony before the U.S. House of Representatives, Committee on Appropriations, Legislative Branch Subcommittee](https://www.rstreet.org/2018/04/17/zach-graves-testimony-before-the-u-s-house-of-representatives-committee-on-appropriations-legislative-branch-subcommittee/). _17-Apr-2018_.
+* Zach Graves, [Written testimony submitted to the U.S. Senate, Committee on Appropriations, Subcommittee on the Legislative Branch regarding the Office of Technology Assessment and the Government Accountability Office](https://www.rstreet.org/2018/04/27/testimony-of-zach-graves-before-the-u-s-senate-committee-on-appropriations-subcommittee-on-the-legislative-branch/). _27-Apr-2018_.
 * Jack Clark, [Testimony before the House Oversight & Government Reform Committee Subcommittee on Information Technology](https://oversight.house.gov/wp-content/uploads/2018/04/Clark-OpenAI-Statement-AI-III-4-18.pdf). _19-Apr-2018_.
 
  
