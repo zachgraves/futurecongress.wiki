@@ -27,7 +27,7 @@ List of legislative actions related to technology assessment in the United State
 
 **Unsuccessful legislative actions**
 
-* [H.Amndt.1171 to H.R.5325](https://www.congress.gov/amendment/114th-congress/house-amendment/1171). _Vote 10-Jun-2016; Failed 179 - 223_.
+* [H.Amdt.1171 to H.R.5325](https://www.congress.gov/amendment/114th-congress/house-amendment/1171). _Vote 10-Jun-2016; Failed 179 - 223_.
 * [H.Res.605](https://www.congress.gov/bill/114th-congress/house-resolution/605). _Introduced 4-Feb-2016_.
 * Discussion draft from Rep. Chaffetz, R-Utah. Would amend the Technology Assessment Act of 1972, renaming OTA the "Office of Systems, Technology, and Innovation / Technology and Innovation Assessment," expanding the Technology Assessment Board to 25 members, as well as making other changes. _Circulated 1-Nov-2016_.
 
