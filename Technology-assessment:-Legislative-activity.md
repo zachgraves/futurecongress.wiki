@@ -1,194 +1,5 @@
 List of legislative actions related to technology assessment in the United States Congress. Note that incidental mentions of OTA may be excluded (e.g. the OTA Director is asked to lend non-specific assistance, OTA is mentioned with other legislative agencies, and so forth).
 
-## 92nd Congress
-
-**Successful legislative actions**
-
-* H.R. 10243 - Technology Assessment Act of 1972. Authorizing legislation for OTA. See: [Public Law 92-484](https://www.gpo.gov/fdsys/pkg/STATUTE-86/pdf/STATUTE-86-Pg797.pdf), [2 U.S.C. 15 §§ 471-481](https://www.law.cornell.edu/uscode/text/2/chapter-15). _Enacted 13-Oct-1972_.
-
-## 93rd Congress
-
-**Successful legislative actions**
-
-* Appropriations: [H.R. 6691](https://www.govtrack.us/congress/bills/93/hr6691/text/enr). Initial funding for OTA of $2,000,000. _Enacted 1-Nov-1973_.
-* Appropriations: [H.R. 14012](https://www.govtrack.us/congress/bills/93/hr14012). Funding for OTA of $4,000,000. _Enacted 13-Aug-1974_.
-
-## 94th Congress
-
-**Successful legislative actions**
-
-* [H.R. 11804](https://www.govtrack.us/congress/bills/94/hr11804). Includes directive for OTA to conduct a study of the Federal Railroad Safety Act of 1970. _Enacted 8-Jul-1976_.
-* Appropriations: [H.R. 13172](https://www.govtrack.us/congress/bills/94/hr13172). Provides supplemental funding for OTA of $93,000. _Enacted 1-Jul-1976_.
-
-## 95th Congress
-
-**Successful legislative actions**
-
-* Appropriations: [H.R. 7932](https://www.govtrack.us/congress/bills/95/hr7932). Funding for OTA of $7,400,000. _Enacted 5-Aug-1977_.
-* Appropriations: [H.R. 12935](https://www.govtrack.us/congress/bills/95/hr12935). Funding for OTA of $$9,700,000. _Enacted 3-Sept–1978_.
-* [S. 2052](https://www.govtrack.us/congress/bills/95/s2052/text). Extends Capitol Police protection to OTA offices. _Enacted 13-Nov-1977_.
-
-## 96th Congress
-
-**Successful legislative actions**
-
-* Appropriations: [H.J.Res. 412](https://www.govtrack.us/congress/bills/96/hjres412). Funding for OTA of $11,000,000. See: [Public Law 96-86](https://www.gpo.gov/fdsys/pkg/STATUTE-93/pdf/STATUTE-93-Pg656.pdf). Provides supplemental funding of $199,000 for OTA. _Enacted 12-Oct-1979_.
-* Appropriations: [H.R. 7542 - Supplemental Appropriations and Rescission Act of 1980](https://www.govtrack.us/congress/bills/96/hr7542). _Enacted 8-July-1980_.
-
-## 97th Congress
-
-**Successful legislative actions**
-
-* Appropriations: [H.R. 3512 - Supplemental Appropriations and Recission Act, 1981](https://www.govtrack.us/congress/bills/97/hr3512). Funding for OTA of $15,400,000. _Enacted 5-June-1981_.
-* Appropriations: [H.J.Res. 325](https://www.govtrack.us/congress/bills/97/hjres325). Funding for OTA of $12,019,000. _Enacted 1-Oct-1981_.
-* Appropriations: [H.R. 6863 - Supplemental Appropriations Act, 1982](https://www.govtrack.us/congress/bills/97/hr6863). Provides supplemental funding of $150,000 for OTA. _Enacted 10-Sept-1982_.
-* [H.R. 6211 - Surface Transportation Assistance Act of 1982](https://www.govtrack.us/congress/bills/97/hr6211). Includes a directive for OTA to conduct a study of high speed ferryboat operation in the Caribbean Sea. _Enacted 6-Jan-1983_.
-
-## 98th Congress
-
-**Successful legislative actions**
-
-* Appropriations: [H.R. 3069 - Supplemental Appropriations Act, 1983](). Provides supplemental funding of $165,000 for OTA. _Enacted 30-July-1983_.
-* Appropriations: [H.R. 3135 - Congressional Operations Appropriation Act, 1984](https://www.govtrack.us/congress/bills/98/hr3135). Funding for OTA of $14,653,000. _Enacted 14-July-1983_.
-* Appropriations: [H.R. 6040 - Second Supplemental Appropriations Act, 1984](). Provides supplemental funding of $178,000 for OTA. _Enacted 22-Aug-1984_.
-* Appropriations: [H.R. 5753 - Legislative Branch Appropriation Act, 1985](). Funding for OTA of $15,549,000. _Enacted 17-July-1984_.
-* [H.R. 2920 - Veterans Health Care Amendments of 1983](https://www.govtrack.us/congress/bills/98/hr2920/text). Requires the OTA Director to submit a report on veterans' health care programs. _Enacted 21-Nov-1983_.
-* [H.R. 4170 - Deficit Reduction Act of 1984](https://www.govtrack.us/congress/bills/98/hr4170/). Requires the OTA Director to conduct a study of physician reimbursement under medicare. _Enacted 18-July-1984_.
-
-## 99th Congress
-
-**Successful legislative actions**
-
-* Appropriations: [H.R. 2577 - Supplemental Appropriations Act, 1985](https://www.govtrack.us/congress/bills/99/hr2577). Provides supplemental funding of $120,000 for OTA. _Enacted 15-Aug-1985_.
-* Appropriations: [H.R. 2942 - Legislative Branch Appropriations Act, 1986](https://www.govtrack.us/congress/bills/99/hr2942). Funding for OTA of $15,300,000. _Enacted 13-Nov-1985_.
-* [H.R. 3128 - Consolidated Omnibus Budget Reconciliation Act of 1985](https://www.govtrack.us/congress/bills/99/hr3128). Directs OTA Director to appoint 11 member Physician Payment Review Commission. _Enacted 17-Apr-1986_.
-* [H.R. 2100 - Food Security Act of 1985](https://www.govtrack.us/congress/bills/99/hr2100). Directs OTA to conduct a study of grain export quality standards and grain handling practices. _Enacted 23-Dec-1985_.
-* [S. 1744 - State Comprehensive Mental Health Services Plan Act of 1986](https://www.govtrack.us/congress/bills/99/s1744). Directs OTA Director to appoint 15 member Advisory Panel on Alzheimer's Disease. _Enacted 14-Nov-1986_.
-* [H.J.Res. 465 - Ethics in Government Act Amendments of 1985](https://www.govtrack.us/congress/bills/99/hjres465). Provides $700,000 for OTA to conduct a classified study on the Strategic Defense Initiative Program. _Enacted 19-Dec-1985_.
-* [H.R. 5300 - Omnibus Budget Reconciliation Act of 1986](https://www.govtrack.us/congress/bills/99/hr5300). Directs OTA Director to appoint 2 additional members of the Physician Payment Review Commission. _Enacted 21-Oct-1986_.
-
-## 100th Congress
-
-**Successful legislative actions**
-
-* Appropriations: [H.J.Res. 395](https://www.govtrack.us/congress/bills/100/hjres395). Funding for OTA of $16,901,000. _Enacted 22-Dec-1987_.
-* Appropriations: [H.R. 1827 - Supplemental Appropriations Act, 1987](https://www.govtrack.us/congress/bills/100/hr1827). Provides supplemental funding of $350,000 for OTA. _Enacted 11-July-1987_.
-* Appropriations: [H.R. 4587 - Legislative Branch Appropriations Act, 1989](https://www.govtrack.us/congress/bills/100/hr4587). Funding for OTA of $17,937,000. _Enacted 1-Oct-1988_.
-* [S. 2560 - Hunger Prevention Act of 1988](https://www.govtrack.us/congress/bills/100/s2560). Directs OTA to conduct a study and comparison of performance standards for nutrition assistance programs. _Enacted 19-Sept-1988_.
-
-## 101st Congress
-
-**Successful legislative actions**
-
-* Appropriations: [H.R. 3014 - Legislative Branch Appropriations Act, 1990](https://www.govtrack.us/congress/bills/101/hr3014). Funding for OTA of $18,900,000. _Enacted 21-Nov-1989_.
-* Appropriations: [H.R. 5399 - Legislative Branch Appropriations Act, 1991](https://www.govtrack.us/congress/bills/101/hr5399). Funding for OTA of $19,557,000. _Enacted 5-Nov-1990_.
-* [H.R. 7 - Carl D. Perkins Vocational and Applied Technology Education Act Amendments of 1990]()https://www.govtrack.us/congress/bills/101/hr7/text. Directs OTA to conduct a study of education programs. _Enacted 25-Sept-1990_.
-* [S. 933 - Americans with Disabilities Act of 1990](https://www.govtrack.us/congress/bills/101/s933). Directs OTA to establish and advisory committee and conduct a study on access needs of individuals with disabilities to buses. _Enacted 26-July-1990_.
-* [H.R. 4793 - Small Business Administration Reauthorization and Amendments Act of 1990](https://www.govtrack.us/congress/bills/101/hr4793). Directs OTA to conduct a study of the effects of deregulation on the economic vitality of rural areas. _Enacted 15-Nov-1990_.
-* [S. 2830 - Food, Agriculture, Conservation, and Trade Act of 1990](https://www.govtrack.us/congress/bills/101/s2830/text). Directs OTA to conduct a study on the costs and benefits of establishing a national digital library system (repealed by [Public Law 104-127](https://www.govtrack.us/congress/bills/104/hr2854)). _Enacted 28-Nov-1990_.
-
-## 102nd Congress
-
-**Successful legislative actions**
-
-* Appropriations: [H.R. 2506 - Legislative Branch Appropriations Act, 1992](https://www.govtrack.us/congress/bills/102/hr2506). Funding for OTA of $21,025,000. _Enacted 14-Aug-1991_.
-* Appropriations: [H.R. 5427 - Legislative Branch Appropriations Act, 1993](https://www.govtrack.us/congress/bills/102/hr5427). Funding for OTA of $21,025,000. _Enacted 6-Oct-1992_.
-* [H.R. 2100 - National Defense Authorization Act for Fiscal Years 1992 and 1993](https://www.govtrack.us/congress/bills/102/hr2100). Directs OTA to study effects of regulations under section 2372 of title 10. _Enacted 5-Dec-1990_.
-* [H.R. 5193 - Veterans Health Care Act of 1992](https://www.govtrack.us/congress/bills/102/hr5193). Directs OTA to conduct a study of intermediate and long-term health consequences of military service in the Persian Gulf theater of operations during the Persian Gulf War (later repealed under [Public Law 103-160](https://www.govtrack.us/congress/bills/103/hr2401)). _Enacted 4-Nov-1992_.
-* [H.R. 6181 - FDA User Fee bill](https://www.govtrack.us/congress/bills/102/hr6181). Directs OTA to conduct a study on dietary supplements. _Enacted 29-Aug-1992_.
-
-## 103rd Congress
-
-**Successful legislative actions**
-
-* Appropriations: [H.R. 2348 - Legislative Branch Appropriations Act, 1994](https://www.govtrack.us/congress/bills/103/hr2348). Funding for OTA of $21,315,000. _Enacted 11-Aug-1993_.
-* Appropriations: [H.R. 4454 - Legislative Branch Appropriations Act, 1995](https://www.govtrack.us/congress/bills/103/hr4454). Funding for OTA of $21,970,000. _Enacted 22-July-1994_.
-* [S. 1614 - Better Nutrition and Health for Children Act of 1994](https://www.govtrack.us/congress/bills/103/s1614). Directs OTA and GAO to conduct a study on the use of private food establishments and caterers by schools that participate in the school lunch program. _Enacted 2-Nov-1994_.
-* [H.R. 5252 - Social Security Act Amendments of 1994](https://www.govtrack.us/congress/bills/103/hr5252). Directs OTA to conduct a study on organ procurement agencies. _Enacted 31-Oct-1994_.
-
-**Unsuccessful legislative actions**
-
-* [H.R. 3777 - Office of Technology Assessment Termination Act](https://www.govtrack.us/congress/bills/103/hr3777/text). _Introduced 2-Feb-1994_.
-
-## 104th Congress
-
-**Successful legislative actions**
-* Appropriations: [H.R.2492](https://www.congress.gov/bill/104th-congress/house-bill/2492/text) - Legislative Branch Appropriations Act, 1996. Eliminates funding for OTA except for $3,615,000 to conduct orderly closure of the office. See: [Public Law 104–53](https://www.congress.gov/104/plaws/publ53/PLAW-104publ53.pdf). _Enacted 19-Nov-1995_.
-
-**Unsuccessful legislative actions**
-* [H.R.1854](https://www.govtrack.us/congress/bills/104/hr1854) - Legislative Branch Appropriations Act, 1996. _Vetoed 3-Oct-1995_.
-  * [H.Amdt.451 to H.Amdt.450 (Amends H.R.1854)](https://www.congress.gov/amendment/104th-congress/house-amendment/451). An amendment, offered as a substitute to the Fazio amendment to reduce the appropriation for the Library of Congress by $15 million and to increase the appropriation for the Congressional Research Service by an equal amount, to enable CRS to assume the functions of the Office of Technology Assessment. _Vote 21-Jun-1995; Agreed 228 - 201_.
-  * [H.Amdt.450 to H.R.1854](https://www.congress.gov/amendment/104th-congress/house-amendment/450). An amendment to restore funding for the Office of Technology Assessment. The amendment would add $18.6 million in funds to continue funding of the office at a level 15% less than current levels. _Vote 21-Jun-1995; Failed 213 - 214_.
-  * [H.Amdt.453 to H.Amdt.452 (Amends H.R.1854)](https://www.congress.gov/amendment/104th-congress/house-amendment/453/actions). _On agreeing to the Houghton amendment (A008) Agreed to without objection 20-Jun-1995_.
-  * [H.Amdt.452 to H.R.1854](https://www.congress.gov/amendment/104th-congress/house-amendment/452). An amendment, as amended by the Houghton amendment, to reduce the appropriation for the Library of Congress by $15 million and to increase the appropriation for the Congressional Research Service by an equal amount, to enable CRS to assume the functions of the Office of Technology Assessment. The amendment is identical to amendment No. 5, as amended by amendment No. 6, on which the proceedings of June 21, 1995 were vacated. _Vote 22-Jun-1995; Agreed 220 - 204_.
-  * [S.Amdt.1808 to H.R.1854](https://www.congress.gov/amendment/104th-congress/senate-amendment/1808). To restore funding to the Office of Technology Assessment. _Vote 20-July-1995; Motion to table agreed 54-45_.
-
-**Hearings**
-
-* House Committee on Appropriations, “[Downsizing government and setting priorities of federal programs](https://ia802701.us.archive.org/15/items/downsizinggovern02unit/downsizinggovern02unit.pdf).” _14-April-1995_.
-
-## 107th Congress
-
-**Successful legislative actions**
-
-* Appropriations: [H. Rept. 107-259](https://www.congress.gov/congressional-report/107th-congress/house-report/259/1). Provided funding for GAO's technology assessment pilot.
-
-**Unsuccessful legislative actions**
-
-* [H.R.2148](https://www.congress.gov/bill/107th-congress/house-bill/2148). _Introduced 13-June-2001_.
-* [S.1716](https://www.congress.gov/bill/107th-congress/senate-bill/1716). Proposal to create a Science and Technology Assessment Service in the legislative branch. _Introduced 15-Nov-2001_.
-* [H.R.4 - Energy Policy Act of 2002](https://www.congress.gov/bill/107th-congress/house-bill/4). Proposal to create a Science and Technology Assessment Service in the legislative branch. _Introduced 27-July-2001_.
-
-## 108th Congress
-
-**Unsuccessful legislative actions**
-
-* [H.R.125](https://www.congress.gov/bill/108th-congress/house-bill/125). _Introduced 7-Jan-2003_.
-* [H.R.4670 - To provide for the establishment of a Center for Scientific and Technical Assessment](https://www.congress.gov/bill/108th-congress/house-bill/4670). _Introduced 23-June-2004_.
-* [H.R.6](https://www.congress.gov/bill/108th-congress/house-bill/6/). Proposal to create a Science and Technology Assessment Service in the legislative branch. _Introduced 7-Apr-2003_.
-
-## 109th Congress
-
-**Hearings**
-
-* House Committee on Science, “[Scientific and Technical Advice for the U.S. Congress](http://ota.fas.org/legislation/testimonyfull_7-25-06.pdf)." _25-July-2006_.
-
-## 110th Congress
-
-**Successful legislative actions**
-
-* Appropriations: [S. Rept. 110-89](https://www.congress.gov/congressional-report/110th-congress/senate-report/89/1); [H. Rept. 110-198](https://www.congress.gov/congressional-report/110th-congress/house-report/198/1). Provided additional funding for GAO's technology assessment program and made it permanent. See: [Public Law 110-161](https://www.gpo.gov/fdsys/pkg/PLAW-110publ161/pdf/PLAW-110publ161.pdf). _Enacted 26-Dec-2007_.
-
-**Unsuccessful legislative actions**
-
-* [S.2307](https://www.congress.gov/bill/110th-congress/senate-bill/2307). Proposal to create a Science and Technology Assessment Service in the legislative branch. _Introduced 5-Nov-2007_.
-
-## 111th Congress
-
-**Letters to Congress**
-
-* Union of Concerned Scientists, Sunlight Foundation, et al., “[Ninety Diverse Organizations Support Restoring the OTA](https://www.ucsusa.org/sites/default/files/legacy/assets/documents/scientific_integrity/OTA-sign-on-letter-1.pdf).” _7-May-2010_.  
-
-## 112th Congress
-
-**Unsuccessful legislative actions**
-
-* [H.Amdt.711 to H.R.2551](https://www.congress.gov/amendment/112th-congress/house-amendment/711). _Vote 22-Jul-2011; Failed 176 - 235_.
-
-## 113th Congress
-
-**Unsuccessful legislative actions**
-
-* [H.Amdt.649 to H.R.4487](https://www.congress.gov/amendment/113th-congress/house-amendment/649). _Vote: 1-May-2014; Failed 164 - 248_.
-
-## 114th Congress
-
-**Unsuccessful legislative actions**
-
-* [H.Amndt.1171 to H.R.5325](https://www.congress.gov/amendment/114th-congress/house-amendment/1171). _Vote 10-Jun-2016; Failed 179 - 223_.
-* [H.Res.605](https://www.congress.gov/bill/114th-congress/house-resolution/605). _Introduced 4-Feb-2016_.
-* Discussion draft from Rep. Chaffetz, R-Utah. Would amend the Technology Assessment Act of 1972, renaming OTA the "Office of Systems, Technology, and Innovation / Technology and Innovation Assessment," expanding the Technology Assessment Board to 25 members, as well as making other changes. _Circulated 1-Nov-2016_.
-
 ## 115th Congress
 
 **Pending legislative actions**
@@ -211,3 +22,195 @@ List of legislative actions related to technology assessment in the United State
 **Letters to Congress**
 
 *   R Street Institute, Lincoln Network, et al., “[Re: Enhancing Congressional Capacity on Technology Policy,](https://www.rstreet.org/2018/05/21/re-enhancing-congressional-capacity-on-technology-policy/).” _21-May-2018_.
+
+## 114th Congress
+
+**Unsuccessful legislative actions**
+
+* [H.Amndt.1171 to H.R.5325](https://www.congress.gov/amendment/114th-congress/house-amendment/1171). _Vote 10-Jun-2016; Failed 179 - 223_.
+* [H.Res.605](https://www.congress.gov/bill/114th-congress/house-resolution/605). _Introduced 4-Feb-2016_.
+* Discussion draft from Rep. Chaffetz, R-Utah. Would amend the Technology Assessment Act of 1972, renaming OTA the "Office of Systems, Technology, and Innovation / Technology and Innovation Assessment," expanding the Technology Assessment Board to 25 members, as well as making other changes. _Circulated 1-Nov-2016_.
+
+## 113th Congress
+
+**Unsuccessful legislative actions**
+
+* [H.Amdt.649 to H.R.4487](https://www.congress.gov/amendment/113th-congress/house-amendment/649). _Vote: 1-May-2014; Failed 164 - 248_.
+
+## 112th Congress
+
+**Unsuccessful legislative actions**
+
+* [H.Amdt.711 to H.R.2551](https://www.congress.gov/amendment/112th-congress/house-amendment/711). _Vote 22-Jul-2011; Failed 176 - 235_.
+
+## 111th Congress
+
+**Letters to Congress**
+
+* Union of Concerned Scientists, Sunlight Foundation, et al., “[Ninety Diverse Organizations Support Restoring the OTA](https://www.ucsusa.org/sites/default/files/legacy/assets/documents/scientific_integrity/OTA-sign-on-letter-1.pdf).” _7-May-2010_.  
+
+## 110th Congress
+
+**Successful legislative actions**
+
+* Appropriations: [S. Rept. 110-89](https://www.congress.gov/congressional-report/110th-congress/senate-report/89/1); [H. Rept. 110-198](https://www.congress.gov/congressional-report/110th-congress/house-report/198/1). Provided additional funding for GAO's technology assessment program and made it permanent. See: [Public Law 110-161](https://www.gpo.gov/fdsys/pkg/PLAW-110publ161/pdf/PLAW-110publ161.pdf). _Enacted 26-Dec-2007_.
+
+**Unsuccessful legislative actions**
+
+* [S.2307](https://www.congress.gov/bill/110th-congress/senate-bill/2307). Proposal to create a Science and Technology Assessment Service in the legislative branch. _Introduced 5-Nov-2007_.
+
+## 109th Congress
+
+**Hearings**
+
+* House Committee on Science, “[Scientific and Technical Advice for the U.S. Congress](http://ota.fas.org/legislation/testimonyfull_7-25-06.pdf)." _25-July-2006_.
+
+## 108th Congress
+
+**Unsuccessful legislative actions**
+
+* [H.R.125](https://www.congress.gov/bill/108th-congress/house-bill/125). _Introduced 7-Jan-2003_.
+* [H.R.4670 - To provide for the establishment of a Center for Scientific and Technical Assessment](https://www.congress.gov/bill/108th-congress/house-bill/4670). _Introduced 23-June-2004_.
+* [H.R.6](https://www.congress.gov/bill/108th-congress/house-bill/6/). Proposal to create a Science and Technology Assessment Service in the legislative branch. _Introduced 7-Apr-2003_.
+
+## 107th Congress
+
+**Successful legislative actions**
+
+* Appropriations: [H. Rept. 107-259](https://www.congress.gov/congressional-report/107th-congress/house-report/259/1). Provided funding for GAO's technology assessment pilot.
+
+**Unsuccessful legislative actions**
+
+* [H.R.2148](https://www.congress.gov/bill/107th-congress/house-bill/2148). _Introduced 13-June-2001_.
+* [S.1716](https://www.congress.gov/bill/107th-congress/senate-bill/1716). Proposal to create a Science and Technology Assessment Service in the legislative branch. _Introduced 15-Nov-2001_.
+* [H.R.4 - Energy Policy Act of 2002](https://www.congress.gov/bill/107th-congress/house-bill/4). Proposal to create a Science and Technology Assessment Service in the legislative branch. _Introduced 27-July-2001_.
+
+## 106th Congress
+
+## 105th Congress
+
+## 104th Congress
+
+**Successful legislative actions**
+* Appropriations: [H.R.2492](https://www.congress.gov/bill/104th-congress/house-bill/2492/text) - Legislative Branch Appropriations Act, 1996. Eliminates funding for OTA except for $3,615,000 to conduct orderly closure of the office. See: [Public Law 104–53](https://www.congress.gov/104/plaws/publ53/PLAW-104publ53.pdf). _Enacted 19-Nov-1995_.
+
+**Unsuccessful legislative actions**
+* [H.R.1854](https://www.govtrack.us/congress/bills/104/hr1854) - Legislative Branch Appropriations Act, 1996. _Vetoed 3-Oct-1995_.
+  * [H.Amdt.451 to H.Amdt.450 (Amends H.R.1854)](https://www.congress.gov/amendment/104th-congress/house-amendment/451). An amendment, offered as a substitute to the Fazio amendment to reduce the appropriation for the Library of Congress by $15 million and to increase the appropriation for the Congressional Research Service by an equal amount, to enable CRS to assume the functions of the Office of Technology Assessment. _Vote 21-Jun-1995; Agreed 228 - 201_.
+  * [H.Amdt.450 to H.R.1854](https://www.congress.gov/amendment/104th-congress/house-amendment/450). An amendment to restore funding for the Office of Technology Assessment. The amendment would add $18.6 million in funds to continue funding of the office at a level 15% less than current levels. _Vote 21-Jun-1995; Failed 213 - 214_.
+  * [H.Amdt.453 to H.Amdt.452 (Amends H.R.1854)](https://www.congress.gov/amendment/104th-congress/house-amendment/453/actions). _On agreeing to the Houghton amendment (A008) Agreed to without objection 20-Jun-1995_.
+  * [H.Amdt.452 to H.R.1854](https://www.congress.gov/amendment/104th-congress/house-amendment/452). An amendment, as amended by the Houghton amendment, to reduce the appropriation for the Library of Congress by $15 million and to increase the appropriation for the Congressional Research Service by an equal amount, to enable CRS to assume the functions of the Office of Technology Assessment. The amendment is identical to amendment No. 5, as amended by amendment No. 6, on which the proceedings of June 21, 1995 were vacated. _Vote 22-Jun-1995; Agreed 220 - 204_.
+  * [S.Amdt.1808 to H.R.1854](https://www.congress.gov/amendment/104th-congress/senate-amendment/1808). To restore funding to the Office of Technology Assessment. _Vote 20-July-1995; Motion to table agreed 54-45_.
+
+**Hearings**
+
+* House Committee on Appropriations, “[Downsizing government and setting priorities of federal programs](https://ia802701.us.archive.org/15/items/downsizinggovern02unit/downsizinggovern02unit.pdf).” _14-April-1995_.
+
+## 103rd Congress
+
+**Successful legislative actions**
+
+* Appropriations: [H.R. 2348 - Legislative Branch Appropriations Act, 1994](https://www.govtrack.us/congress/bills/103/hr2348). Funding for OTA of $21,315,000. _Enacted 11-Aug-1993_.
+* Appropriations: [H.R. 4454 - Legislative Branch Appropriations Act, 1995](https://www.govtrack.us/congress/bills/103/hr4454). Funding for OTA of $21,970,000. _Enacted 22-July-1994_.
+* [S. 1614 - Better Nutrition and Health for Children Act of 1994](https://www.govtrack.us/congress/bills/103/s1614). Directs OTA and GAO to conduct a study on the use of private food establishments and caterers by schools that participate in the school lunch program. _Enacted 2-Nov-1994_.
+* [H.R. 5252 - Social Security Act Amendments of 1994](https://www.govtrack.us/congress/bills/103/hr5252). Directs OTA to conduct a study on organ procurement agencies. _Enacted 31-Oct-1994_.
+
+**Unsuccessful legislative actions**
+
+* [H.R. 3777 - Office of Technology Assessment Termination Act](https://www.govtrack.us/congress/bills/103/hr3777/text). _Introduced 2-Feb-1994_.
+## 102nd Congress
+
+**Successful legislative actions**
+
+* Appropriations: [H.R. 2506 - Legislative Branch Appropriations Act, 1992](https://www.govtrack.us/congress/bills/102/hr2506). Funding for OTA of $21,025,000. _Enacted 14-Aug-1991_.
+* Appropriations: [H.R. 5427 - Legislative Branch Appropriations Act, 1993](https://www.govtrack.us/congress/bills/102/hr5427). Funding for OTA of $21,025,000. _Enacted 6-Oct-1992_.
+* [H.R. 2100 - National Defense Authorization Act for Fiscal Years 1992 and 1993](https://www.govtrack.us/congress/bills/102/hr2100). Directs OTA to study effects of regulations under section 2372 of title 10. _Enacted 5-Dec-1990_.
+* [H.R. 5193 - Veterans Health Care Act of 1992](https://www.govtrack.us/congress/bills/102/hr5193). Directs OTA to conduct a study of intermediate and long-term health consequences of military service in the Persian Gulf theater of operations during the Persian Gulf War (later repealed under [Public Law 103-160](https://www.govtrack.us/congress/bills/103/hr2401)). _Enacted 4-Nov-1992_.
+* [H.R. 6181 - FDA User Fee bill](https://www.govtrack.us/congress/bills/102/hr6181). Directs OTA to conduct a study on dietary supplements. _Enacted 29-Aug-1992_.
+
+## 101st Congress
+
+**Successful legislative actions**
+
+* Appropriations: [H.R. 3014 - Legislative Branch Appropriations Act, 1990](https://www.govtrack.us/congress/bills/101/hr3014). Funding for OTA of $18,900,000. _Enacted 21-Nov-1989_.
+* Appropriations: [H.R. 5399 - Legislative Branch Appropriations Act, 1991](https://www.govtrack.us/congress/bills/101/hr5399). Funding for OTA of $19,557,000. _Enacted 5-Nov-1990_.
+* [H.R. 7 - Carl D. Perkins Vocational and Applied Technology Education Act Amendments of 1990]()https://www.govtrack.us/congress/bills/101/hr7/text. Directs OTA to conduct a study of education programs. _Enacted 25-Sept-1990_.
+* [S. 933 - Americans with Disabilities Act of 1990](https://www.govtrack.us/congress/bills/101/s933). Directs OTA to establish and advisory committee and conduct a study on access needs of individuals with disabilities to buses. _Enacted 26-July-1990_.
+* [H.R. 4793 - Small Business Administration Reauthorization and Amendments Act of 1990](https://www.govtrack.us/congress/bills/101/hr4793). Directs OTA to conduct a study of the effects of deregulation on the economic vitality of rural areas. _Enacted 15-Nov-1990_.
+* [S. 2830 - Food, Agriculture, Conservation, and Trade Act of 1990](https://www.govtrack.us/congress/bills/101/s2830/text). Directs OTA to conduct a study on the costs and benefits of establishing a national digital library system (repealed by [Public Law 104-127](https://www.govtrack.us/congress/bills/104/hr2854)). _Enacted 28-Nov-1990_.
+
+## 100th Congress
+
+**Successful legislative actions**
+
+* Appropriations: [H.J.Res. 395](https://www.govtrack.us/congress/bills/100/hjres395). Funding for OTA of $16,901,000. _Enacted 22-Dec-1987_.
+* Appropriations: [H.R. 1827 - Supplemental Appropriations Act, 1987](https://www.govtrack.us/congress/bills/100/hr1827). Provides supplemental funding of $350,000 for OTA. _Enacted 11-July-1987_.
+* Appropriations: [H.R. 4587 - Legislative Branch Appropriations Act, 1989](https://www.govtrack.us/congress/bills/100/hr4587). Funding for OTA of $17,937,000. _Enacted 1-Oct-1988_.
+* [S. 2560 - Hunger Prevention Act of 1988](https://www.govtrack.us/congress/bills/100/s2560). Directs OTA to conduct a study and comparison of performance standards for nutrition assistance programs. _Enacted 19-Sept-1988_.
+
+## 99th Congress
+
+**Successful legislative actions**
+
+* Appropriations: [H.R. 2577 - Supplemental Appropriations Act, 1985](https://www.govtrack.us/congress/bills/99/hr2577). Provides supplemental funding of $120,000 for OTA. _Enacted 15-Aug-1985_.
+* Appropriations: [H.R. 2942 - Legislative Branch Appropriations Act, 1986](https://www.govtrack.us/congress/bills/99/hr2942). Funding for OTA of $15,300,000. _Enacted 13-Nov-1985_.
+* [H.R. 3128 - Consolidated Omnibus Budget Reconciliation Act of 1985](https://www.govtrack.us/congress/bills/99/hr3128). Directs OTA Director to appoint 11 member Physician Payment Review Commission. _Enacted 17-Apr-1986_.
+* [H.R. 2100 - Food Security Act of 1985](https://www.govtrack.us/congress/bills/99/hr2100). Directs OTA to conduct a study of grain export quality standards and grain handling practices. _Enacted 23-Dec-1985_.
+* [S. 1744 - State Comprehensive Mental Health Services Plan Act of 1986](https://www.govtrack.us/congress/bills/99/s1744). Directs OTA Director to appoint 15 member Advisory Panel on Alzheimer's Disease. _Enacted 14-Nov-1986_.
+* [H.J.Res. 465 - Ethics in Government Act Amendments of 1985](https://www.govtrack.us/congress/bills/99/hjres465). Provides $700,000 for OTA to conduct a classified study on the Strategic Defense Initiative Program. _Enacted 19-Dec-1985_.
+* [H.R. 5300 - Omnibus Budget Reconciliation Act of 1986](https://www.govtrack.us/congress/bills/99/hr5300). Directs OTA Director to appoint 2 additional members of the Physician Payment Review Commission. _Enacted 21-Oct-1986_.
+
+## 98th Congress
+
+**Successful legislative actions**
+
+* Appropriations: [H.R. 3069 - Supplemental Appropriations Act, 1983](). Provides supplemental funding of $165,000 for OTA. _Enacted 30-July-1983_.
+* Appropriations: [H.R. 3135 - Congressional Operations Appropriation Act, 1984](https://www.govtrack.us/congress/bills/98/hr3135). Funding for OTA of $14,653,000. _Enacted 14-July-1983_.
+* Appropriations: [H.R. 6040 - Second Supplemental Appropriations Act, 1984](). Provides supplemental funding of $178,000 for OTA. _Enacted 22-Aug-1984_.
+* Appropriations: [H.R. 5753 - Legislative Branch Appropriation Act, 1985](). Funding for OTA of $15,549,000. _Enacted 17-July-1984_.
+* [H.R. 2920 - Veterans Health Care Amendments of 1983](https://www.govtrack.us/congress/bills/98/hr2920/text). Requires the OTA Director to submit a report on veterans' health care programs. _Enacted 21-Nov-1983_.
+* [H.R. 4170 - Deficit Reduction Act of 1984](https://www.govtrack.us/congress/bills/98/hr4170/). Requires the OTA Director to conduct a study of physician reimbursement under medicare. _Enacted 18-July-1984_.
+
+## 97th Congress
+
+**Successful legislative actions**
+
+* Appropriations: [H.R. 3512 - Supplemental Appropriations and Recission Act, 1981](https://www.govtrack.us/congress/bills/97/hr3512). Funding for OTA of $15,400,000. _Enacted 5-June-1981_.
+* Appropriations: [H.J.Res. 325](https://www.govtrack.us/congress/bills/97/hjres325). Funding for OTA of $12,019,000. _Enacted 1-Oct-1981_.
+* Appropriations: [H.R. 6863 - Supplemental Appropriations Act, 1982](https://www.govtrack.us/congress/bills/97/hr6863). Provides supplemental funding of $150,000 for OTA. _Enacted 10-Sept-1982_.
+* [H.R. 6211 - Surface Transportation Assistance Act of 1982](https://www.govtrack.us/congress/bills/97/hr6211). Includes a directive for OTA to conduct a study of high speed ferry boat operation in the Caribbean Sea. _Enacted 6-Jan-1983_.
+
+## 96th Congress
+
+**Successful legislative actions**
+
+* Appropriations: [H.J.Res. 412](https://www.govtrack.us/congress/bills/96/hjres412). Funding for OTA of $11,000,000. See: [Public Law 96-86](https://www.gpo.gov/fdsys/pkg/STATUTE-93/pdf/STATUTE-93-Pg656.pdf). Provides supplemental funding of $199,000 for OTA. _Enacted 12-Oct-1979_.
+* Appropriations: [H.R. 7542 - Supplemental Appropriations and Rescission Act of 1980](https://www.govtrack.us/congress/bills/96/hr7542). _Enacted 8-July-1980_.
+
+## 95th Congress
+
+**Successful legislative actions**
+
+* Appropriations: [H.R. 7932](https://www.govtrack.us/congress/bills/95/hr7932). Funding for OTA of $7,400,000. _Enacted 5-Aug-1977_.
+* Appropriations: [H.R. 12935](https://www.govtrack.us/congress/bills/95/hr12935). Funding for OTA of $$9,700,000. _Enacted 3-Sept–1978_.
+* [S. 2052](https://www.govtrack.us/congress/bills/95/s2052/text). Extends Capitol Police protection to OTA offices. _Enacted 13-Nov-1977_.
+
+## 94th Congress
+
+**Successful legislative actions**
+
+* [H.R. 11804](https://www.govtrack.us/congress/bills/94/hr11804). Includes directive for OTA to conduct a study of the Federal Railroad Safety Act of 1970. _Enacted 8-Jul-1976_.
+* Appropriations: [H.R. 13172](https://www.govtrack.us/congress/bills/94/hr13172). Provides supplemental funding for OTA of $93,000. _Enacted 1-Jul-1976_.
+
+## 93rd Congress
+
+**Successful legislative actions**
+
+* Appropriations: [H.R. 6691](https://www.govtrack.us/congress/bills/93/hr6691/text/enr). Initial funding for OTA of $2,000,000. _Enacted 1-Nov-1973_.
+* Appropriations: [H.R. 14012](https://www.govtrack.us/congress/bills/93/hr14012). Funding for OTA of $4,000,000. _Enacted 13-Aug-1974_.
+
+## 92nd Congress
+
+**Successful legislative actions**
+
+* H.R. 10243 - Technology Assessment Act of 1972. Authorizing legislation for OTA. See: [Public Law 92-484](https://www.gpo.gov/fdsys/pkg/STATUTE-86/pdf/STATUTE-86-Pg797.pdf), [2 U.S.C. 15 §§ 471-481](https://www.law.cornell.edu/uscode/text/2/chapter-15). _Enacted 13-Oct-1972_.
