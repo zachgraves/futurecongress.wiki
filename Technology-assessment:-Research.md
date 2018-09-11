@@ -24,5 +24,5 @@ Research papers, books and other major publications about technology assessment.
 * Zach Graves, [Written testimony submitted to the U.S. Senate, Committee on Appropriations, Subcommittee on the Legislative Branch regarding the Office of Technology Assessment and the Government Accountability Office](https://www.rstreet.org/2018/04/27/testimony-of-zach-graves-before-the-u-s-senate-committee-on-appropriations-subcommittee-on-the-legislative-branch/). _27-Apr-2018_.
 * Jack Clark, [Testimony before the House Oversight & Government Reform Committee Subcommittee on Information Technology](https://oversight.house.gov/wp-content/uploads/2018/04/Clark-OpenAI-Statement-AI-III-4-18.pdf). _19-Apr-2018_.
 * M. Granger Morgan and William Stiles, "An external evaluation of GAO's assessment of technologies for border control," October 18, 2002.
-
+* "[Congress's use of science](https://mcmprodaaas.s3.amazonaws.com/s3fs-public/content_files/Congress%27s%20use%20of%20science%20031918.pdf?tBHp1BQmO6RYe0uKiRrW.LSlIq8k_Ixk)," AAAS, October 13, 2017.
  
