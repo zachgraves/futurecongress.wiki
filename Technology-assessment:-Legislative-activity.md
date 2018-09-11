@@ -214,3 +214,27 @@ List of legislative actions related to technology assessment in the United State
 **Successful legislative actions**
 
 * H.R. 10243 - Technology Assessment Act of 1972. Authorizing legislation for OTA. See: [Public Law 92-484](https://www.gpo.gov/fdsys/pkg/STATUTE-86/pdf/STATUTE-86-Pg797.pdf), [2 U.S.C. 15 §§ 471-481](https://www.law.cornell.edu/uscode/text/2/chapter-15). _Enacted 13-Oct-1972_.
+
+**Reports**
+
+* Staff study of Senate Committee on Rules and Administration, Subcommittee on Computer Services, "[Technology assessment for the Congress](https://catalog.hathitrust.org/Record/101818520)." _Published 1-Nov-1972_.
+
+## 91st Congress
+
+**Unsuccessful legislative actions**
+
+* H.R. 17046 (citation needed)
+
+**Hearings**
+
+* House Committee on Science and Astronautics, Subcommittee on Science, Research and Development, "Technology Assessment and the Environment: Hearings before the Subcommittee on Science, Research and Development." 
+* House Committee on Science and Astronautics, Subcommittee on Science, Research and Development, "[Hearings on H.R. 17046](https://catalog.hathitrust.org/Record/011421595)." _Published 31-Aug-1970_.
+
+## 90th Congress
+
+## 89th Congress
+
+**Hearings**
+
+* House Committee on Science and Astronautics, Subcommittee on Science, Research and Development, "Inquires, Legislation Policy Studies Regarding Science and Technology: The Second Progress Report of the Subcommittee on Science Research and Development."
+
