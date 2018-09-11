@@ -195,6 +195,10 @@ List of legislative actions related to technology assessment in the United State
 * Appropriations: [H.R. 12935](https://www.govtrack.us/congress/bills/95/hr12935). Funding for OTA of $$9,700,000. _Enacted 3-Sept–1978_.
 * [S. 2052](https://www.govtrack.us/congress/bills/95/s2052/text). Extends Capitol Police protection to OTA offices. _Enacted 13-Nov-1977_.
 
+**Hearings**
+
+* House Committee on Science and Technology, Subcommittee on Science, Research and Technology, "[Review of the Technology Assessment Act](https://catalog.hathitrust.org/Record/002943666?type%5B%5D=all&lookfor%5B%5D=%22Technology%20assessment%22&filter%5B%5D=topicStr%3ATechnology%20assessment%20United%20States&ft=)."
+
 ## 94th Congress
 
 **Successful legislative actions**
