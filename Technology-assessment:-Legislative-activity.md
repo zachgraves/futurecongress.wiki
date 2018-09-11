@@ -235,11 +235,11 @@ List of legislative actions related to technology assessment in the United State
 
 **Unsuccessful legislative actions**
 
-* H.R. 17046 (citation needed)
+* H.R. 17046. _Citation needed_.
 
 **Hearings**
 
-* House Committee on Science and Astronautics, Subcommittee on Science, Research and Development, "Technology Assessment and the Environment: Hearings before the Subcommittee on Science, Research and Development." 
+* House Committee on Science and Astronautics, Subcommittee on Science, Research and Development, "Technology Assessment and the Environment: Hearings before the Subcommittee on Science, Research and Development." _Citation needed_.
 * House Committee on Science and Astronautics, Subcommittee on Science, Research and Development, "[Hearings on H.R. 17046](https://catalog.hathitrust.org/Record/011421595)." _Published 31-Aug-1970_.
 
 ## 90th Congress
@@ -248,5 +248,5 @@ List of legislative actions related to technology assessment in the United State
 
 **Hearings**
 
-* House Committee on Science and Astronautics, Subcommittee on Science, Research and Development, "Inquires, Legislation Policy Studies Regarding Science and Technology: The Second Progress Report of the Subcommittee on Science Research and Development."
+* House Committee on Science and Astronautics, Subcommittee on Science, Research and Development, "Inquires, Legislation Policy Studies Regarding Science and Technology: The Second Progress Report of the Subcommittee on Science Research and Development." _Citation needed_.
 
