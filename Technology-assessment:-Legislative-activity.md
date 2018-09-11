@@ -206,6 +206,14 @@ List of legislative actions related to technology assessment in the United State
 * [H.R. 11804](https://www.govtrack.us/congress/bills/94/hr11804). Includes directive for OTA to conduct a study of the Federal Railroad Safety Act of 1970. _Enacted 8-Jul-1976_.
 * Appropriations: [H.R. 13172](https://www.govtrack.us/congress/bills/94/hr13172). Provides supplemental funding for OTA of $93,000. _Enacted 1-Jul-1976_.
 
+**Hearings**
+
+* "[Hearings before the Technology Assessment Board](https://babel.hathitrust.org/cgi/pt?id=uiug.30112048417734;view=1up;seq=6)." _1976_. 
+
+**Reports**
+
+* Technology Assessment Board, "[Technology Assessment in Business and Government](https://babel.hathitrust.org/cgi/pt?id=umn.31951003049418l;view=1up;seq=3)." _Published Jan-1977_. 
+
 ## 93rd Congress
 
 **Successful legislative actions**
