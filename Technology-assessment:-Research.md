@@ -25,4 +25,6 @@ Research papers, books and other major publications about technology assessment.
 * Jack Clark, [Testimony before the House Oversight & Government Reform Committee Subcommittee on Information Technology](https://oversight.house.gov/wp-content/uploads/2018/04/Clark-OpenAI-Statement-AI-III-4-18.pdf). _19-Apr-2018_.
 * M. Granger Morgan and William Stiles, "An external evaluation of GAO's assessment of technologies for border control," October 18, 2002.
 * "[Congress's use of science](https://mcmprodaaas.s3.amazonaws.com/s3fs-public/content_files/Congress%27s%20use%20of%20science%20031918.pdf?tBHp1BQmO6RYe0uKiRrW.LSlIq8k_Ixk)," AAAS, October 13, 2017.
+* Jon Peha, [Testimony before House Science Committee, Hearing on Scientific and Technical Advice for Congress](http://users.ece.cmu.edu/~peha/Peha_testimony_House_Science_Committee_2006.pdf). _25-July-2006_.
+* Jon Peha, "[Science and Technology Advice for Congress: Past, Present, and Future](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3219892)," Renewable Resources Journal, vol 24, no. 2, Summer 2006.
  
