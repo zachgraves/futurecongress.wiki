@@ -1,4 +1,4 @@
-Welcome to the [FutureCongress](http://www.futurecongress.org) wiki! 
+Welcome to the [FutureCongress](http://www.futurecongress.org) wiki! This page was created by [Zach Graves](mailto:lzacharygraves@gmail.com), but is open to outside contributors.
 
 # Technology assessment
 
