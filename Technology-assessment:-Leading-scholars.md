@@ -1,4 +1,4 @@
-List of scholars who have published substantive work on technology assessment.
+List of scholars who have published substantive work on technology assessment or science and technology expertise in Congress.
 
 ## Academia
 
@@ -9,6 +9,10 @@ List of scholars who have published substantive work on technology assessment.
 * [M. Granger Morgan](https://www.cmu.edu/epp/people/faculty/m-granger-morgan.html), Hamerschlag University Professor of Engineering, Carnegie Mellon University
 * [Jon Peha](https://users.ece.cmu.edu/~peha/), Professor in the Department of Engineering and Public Policy and the Deptartment of Electrical and Computer Engineering at Carnegie Mellon University
 * [Bruce Bimber](http://www.polsci.ucsb.edu/people/bruce-bimber), Professor of Political Science, University of California Santa Barbara
+* [Ryan Calo](https://www.law.uw.edu/directory/calo-ryan), Lane Powell & D. Wayne Gittinger Endowed Professorship
+Associate Professor of Law
+* [Rob Seamans](http://www.stern.nyu.edu/faculty/bio/robert-seamans), Associate Professor at New York University’s Stern School of Business
+* [Alexandra Givens](https://www.law.georgetown.edu/faculty/alexandra-givens/), Executive Director of the Institute for Technology Law & Policy at Georgetown Law
 * Christopher T. Hill, Professor of Public Policy and Technology (Emeritus), Schar School of Policy and Government, George Mason University
 * Gerald Epstein
 
