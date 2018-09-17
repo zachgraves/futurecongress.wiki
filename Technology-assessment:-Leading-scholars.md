@@ -1,10 +1,17 @@
+List of scholars working on technology assessment.
+
 ## Academia
 
 * [Daniel Sarewitz](https://cspo.org/people/sarewitz-daniel/), Professor, School for the Future of Innovation in Society, Arizona State University
 * [Robert Cook-Deegan](https://cspo.org/people/robert-m-cook-deegan/), Professor, School for the Future of Innovation in Society, Arizona State University
+* [Mahmud Farooque](https://cspo.org/people/farooque-mahmud/), Clinical Associate Professor, School for the Future of Innovation in Society, Arizona State University
+* [Darlene Cavalier](https://isearch.asu.edu/profile/2186378), Professor, School for the Future of Innovation in Society, Arizona State University
 * [M. Granger Morgan](https://www.cmu.edu/epp/people/faculty/m-granger-morgan.html), Hamerschlag University Professor of Engineering, Carnegie Mellon University
 * [Jon Peha](https://users.ece.cmu.edu/~peha/), Professor in the Department of Engineering and Public Policy and the Deptartment of Electrical and Computer Engineering at Carnegie Mellon University
+* [Bruce Bimber](http://www.polsci.ucsb.edu/people/bruce-bimber), Professor of Political Science, University of California Santa Barbara
+* Christopher T. Hill, Professor of Public Policy and Technology (Emeritus), Schar School of Policy and Government, George Mason University
+* Gerald Epstein
 
-## Think Tanks, Research Groups, and other Nonprofits
+## Research Groups and Nonprofits
 
 * [Peter Blair](http://sites.nationalacademies.org/deps/deps_037387), Executive Director, Division on Engineering and Physical Sciences, National Research Council
