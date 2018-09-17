@@ -1,4 +1,4 @@
-List of scholars working on technology assessment.
+List of scholars who have published substantive work on technology assessment.
 
 ## Academia
 
