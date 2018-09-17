@@ -22,6 +22,6 @@ Click on one of the sections below for links and resources on technology assessm
 
 ### [Resources on congressional capacity](https://github.com/zachgraves/futurecongress/wiki/Resources-on-congressional-capacity)
 
-# Scholars
+# Scholarship
 
 ### [List of leading scholars](https://github.com/zachgraves/futurecongress/wiki/Leading-scholars)
