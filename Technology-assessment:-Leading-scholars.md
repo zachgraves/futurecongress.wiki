@@ -13,6 +13,7 @@ List of scholars who have published substantive work on technology assessment or
 Associate Professor of Law
 * [Rob Seamans](http://www.stern.nyu.edu/faculty/bio/robert-seamans), Associate Professor at New York University’s Stern School of Business
 * [Alexandra Givens](https://www.law.georgetown.edu/faculty/alexandra-givens/), Executive Director of the Institute for Technology Law & Policy at Georgetown Law
+* [Lorelei Kelly](http://beeckcenter.georgetown.edu/lorelei-kelly/), Fellow, Beeck Center for Social Impact + Innovation at Georgetown University
 * Christopher T. Hill, Professor of Public Policy and Technology (Emeritus), Schar School of Policy and Government, George Mason University
 * Gerald Epstein
 
