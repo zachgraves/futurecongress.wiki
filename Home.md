@@ -14,6 +14,8 @@ Click on one of the sections below for links and resources on technology assessm
 
 ### [Global institutions](https://github.com/zachgraves/futurecongress/wiki/Technology-assessment:-Global-institutions)
 
+### [Leading scholars](https://github.com/zachgraves/futurecongress/wiki/Technology-assessment:-Leading-scholars)
+
 # Congressional fellowships
 
 ### [List of congressional fellowships](https://github.com/zachgraves/futurecongress/wiki/List-of-congressional-fellowships)
