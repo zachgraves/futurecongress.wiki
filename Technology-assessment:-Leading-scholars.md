@@ -1,4 +1,4 @@
-List of scholars exploring the need for greater technical capacity in government.
+List of scholars exploring issues in technology assessment, congressional capacity, and the need for greater technical capacity in government.
 
 ## Academia
 
