@@ -11,6 +11,7 @@ Research papers, books and other major publications about technology assessment.
 
 **Post-OTA**
 
+* Zach Graves, “[Rebuilding a technology assessment office in Congress: Frequently asked questions](https://2o9ub0417chl2lg6m43em6psi2i-wpengine.netdna-ssl.com/wp-content/uploads/2018/09/No.-152.pdf),” R Street Institute, September 2018.
 *   Zach Graves and Kevin Kosar, “[Bring in the Nerds: Reviving the Office of Technology Assessment](https://2o9ub0417chl2lg6m43em6psi2i-wpengine.netdna-ssl.com/wp-content/uploads/2018/04/Final-128-1.pdf),” R Street Institute, January 2018.
 *   Adam Keiper, “[Science and Congress](https://www.thenewatlantis.com/publications/science-and-congress),” The New Atlantis, Fall 2004-Winter 2005.
 *   Richard Sclove, “[Reinventing Technology Assessment,](http://www.loka.org/documents/reinventingtechnologyassessment1.pdf)” Woodrow Wilson International Center for Scholars, April 2010.
