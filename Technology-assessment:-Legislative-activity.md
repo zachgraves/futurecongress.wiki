@@ -30,6 +30,7 @@ List of legislative actions related to technology assessment in the United State
 **Other**
 
 * Office of the Democratic Leader, "[A Better Deal](https://abetterdeal.democraticleader.gov/the-proposals/tools-for-the-21st-century/)." Agenda includes reestablishing OTA.
+* Office of the Democratic Whip, "[Returning to a Government Of, By, and For the People](https://www.democraticwhip.gov/content/hoyer-delivers-speech-returning-government-and-people)." Mentions reestablishing OTA.
 
 ## 114th Congress
 
