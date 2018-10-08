@@ -2,11 +2,15 @@ List of legislative actions related to technology assessment in the United State
 
 ## 115th Congress
 
+**Successful legislative actions**
+
+* Appropriations: [H.R.5895](https://www.congress.gov/bill/115th-congress/house-bill/5895) – Energy and Water, Legislative Branch, and Military Construction and Veterans Affairs Appropriations Act, 2019
+  * Conference Version: [Conference report at joint explanatory statement](https://www.appropriations.senate.gov/news/conferees-reach-final-agreement-first-appropriations-minibus-filed). Directs a study by NAPA on technology assessment administered by CRS, as well as the expansion of GAO's tech assessment program. _Published 10-Sept-2018_.
+    * Senate Version: [S. Rept. 115-274](https://www.congress.gov/congressional-report/115th-congress/senate-report/274/1). Directs a study by NAPA on technology assessment administered by GAO, as well as the expansion of GAO's tech assessment program. _Published 14-June-2018_.
+    * House Version: [H. Rept. 115-696](https://www.congress.gov/congressional-report/115th-congress/house-report/696). Directed a study by NAPA or similar entity on technology assessment administered by CRS. _Published 21-May-2018_.
+
 **Pending legislative actions**
 
-* Appropriations: [S. Rept. 115-274](https://www.congress.gov/congressional-report/115th-congress/senate-report/274/1). Directs a study by NAPA on technology assessment administered by GAO, as well as the expansion of GAO's tech assessment program. _Published 14-June-2018_.
-* Appropriations: [H. Rept. 115-696](https://www.congress.gov/congressional-report/115th-congress/house-report/696). Directed a study by NAPA or similar entity on technology assessment administered by CRS. _Published 21-May-2018_.
-* Appropriations: [Conference report at joint explanatory statement](https://www.appropriations.senate.gov/news/conferees-reach-final-agreement-first-appropriations-minibus-filed). Directs a study by NAPA on technology assessment administered by CRS, as well as the expansion of GAO's tech assessment program. _Published 10-Sept-2018_.
 * [S.3357 - Anti-Corruption and Public Integrity Act](https://www.congress.gov/bill/115th-congress/senate-bill/3357). _Introduced 21-Aug-2018_.
 * [H.Res.849](https://www.congress.gov/bill/115th-congress/house-resolution/849). _Introduced 26-Apr-2018_.
 
@@ -23,7 +27,7 @@ List of legislative actions related to technology assessment in the United State
 
 *   R Street Institute, Lincoln Network, et al., “[Re: Enhancing Congressional Capacity on Technology Policy,](https://www.rstreet.org/2018/05/21/re-enhancing-congressional-capacity-on-technology-policy/).” _21-May-2018_.
 
-**Political activity**
+**Other**
 
 * Office of the Democratic Leader, "[A Better Deal](https://abetterdeal.democraticleader.gov/the-proposals/tools-for-the-21st-century/)." Agenda includes reestablishing OTA.
 
@@ -99,7 +103,7 @@ List of legislative actions related to technology assessment in the United State
 * Appropriations: [H.R.2492](https://www.congress.gov/bill/104th-congress/house-bill/2492/text) - Legislative Branch Appropriations Act, 1996. Eliminates funding for OTA except for $3,615,000 to conduct orderly closure of the office. See: [Public Law 104–53](https://www.congress.gov/104/plaws/publ53/PLAW-104publ53.pdf). _Enacted 19-Nov-1995_.
 
 **Unsuccessful legislative actions**
-* [H.R.1854](https://www.govtrack.us/congress/bills/104/hr1854) - Legislative Branch Appropriations Act, 1996. _Vetoed 3-Oct-1995_.
+* Appropriations: [H.R.1854](https://www.govtrack.us/congress/bills/104/hr1854) - Legislative Branch Appropriations Act, 1996. _Vetoed 3-Oct-1995_.
   * [H.Amdt.451 to H.Amdt.450 (Amends H.R.1854)](https://www.congress.gov/amendment/104th-congress/house-amendment/451). An amendment, offered as a substitute to the Fazio amendment to reduce the appropriation for the Library of Congress by $15 million and to increase the appropriation for the Congressional Research Service by an equal amount, to enable CRS to assume the functions of the Office of Technology Assessment. _Vote 21-Jun-1995; Agreed 228 - 201_.
   * [H.Amdt.450 to H.R.1854](https://www.congress.gov/amendment/104th-congress/house-amendment/450). An amendment to restore funding for the Office of Technology Assessment. The amendment would add $18.6 million in funds to continue funding of the office at a level 15% less than current levels. _Vote 21-Jun-1995; Failed 213 - 214_.
   * [H.Amdt.453 to H.Amdt.452 (Amends H.R.1854)](https://www.congress.gov/amendment/104th-congress/house-amendment/453/actions). _On agreeing to the Houghton amendment (A008) Agreed to without objection 20-Jun-1995_.
