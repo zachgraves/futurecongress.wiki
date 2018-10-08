@@ -27,7 +27,7 @@ List of legislative actions related to technology assessment in the United State
 
 *   R Street Institute, Lincoln Network, et al., “[Re: Enhancing Congressional Capacity on Technology Policy,](https://www.rstreet.org/2018/05/21/re-enhancing-congressional-capacity-on-technology-policy/).” _21-May-2018_.
 
-**Other**
+**Other materials**
 
 * Office of the Democratic Leader, "[A Better Deal](https://abetterdeal.democraticleader.gov/the-proposals/tools-for-the-21st-century/)." Agenda includes reestablishing OTA.
 * Office of the Democratic Whip, "[Returning to a Government Of, By, and For the People](https://www.democraticwhip.gov/content/hoyer-delivers-speech-returning-government-and-people)." Mentions reestablishing OTA.
