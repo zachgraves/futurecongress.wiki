@@ -23,6 +23,10 @@ List of legislative actions related to technology assessment in the United State
 
 *   R Street Institute, Lincoln Network, et al., “[Re: Enhancing Congressional Capacity on Technology Policy,](https://www.rstreet.org/2018/05/21/re-enhancing-congressional-capacity-on-technology-policy/).” _21-May-2018_.
 
+**Political activity**
+
+* Office of the Democratic Leader, "[A Better Deal](https://abetterdeal.democraticleader.gov/the-proposals/tools-for-the-21st-century/)." Agenda includes reestablishing OTA.
+
 ## 114th Congress
 
 **Unsuccessful legislative actions**
