@@ -198,7 +198,7 @@ List of legislative actions related to technology assessment in the United State
 
 **Reports**
 
-* Congressional Research Service, "[Technical information for Congress](https://babel.hathitrust.org/cgi/pt?id=uc1.31210018783397;view=1up;seq=1)." _July-1979_. 
+* Congressional Research Service, "[Technical information for Congress, Third Edition](https://babel.hathitrust.org/cgi/pt?id=uc1.31210018783397;view=1up;seq=1)." _July-1979_. 
 
 ## 95th Congress
 
