@@ -230,6 +230,10 @@ List of legislative actions related to technology assessment in the United State
 * Appropriations: [H.R. 6691](https://www.govtrack.us/congress/bills/93/hr6691/text/enr). Initial funding for OTA of $2,000,000. _Enacted 1-Nov-1973_.
 * Appropriations: [H.R. 14012](https://www.govtrack.us/congress/bills/93/hr14012). Funding for OTA of $4,000,000. _Enacted 13-Aug-1974_.
 
+**Reports**
+
+* Congressional Research Service, "[Office of Technology Assessment: background and status](https://babel.hathitrust.org/cgi/pt?id=uc1.a0000094615;view=1up;seq=1)." _15-Oct-1973_.
+
 ## 92nd Congress
 
 **Successful legislative actions**
