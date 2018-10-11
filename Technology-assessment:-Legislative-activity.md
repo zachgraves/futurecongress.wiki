@@ -247,6 +247,7 @@ List of legislative actions related to technology assessment in the United State
 **Reports**
 
 * Staff study of Senate Committee on Rules and Administration, Subcommittee on Computer Services, "[Technology assessment for the Congress](https://catalog.hathitrust.org/Record/101818520)." _Published 1-Nov-1972_.
+* Congressional Research Service, "[Technical information for Congress, Second Edition](https://babel.hathitrust.org/cgi/pt?id=uiug.30112083813326;view=1up;seq=1)." _29-June-1971_. 
 
 ## 91st Congress
 
