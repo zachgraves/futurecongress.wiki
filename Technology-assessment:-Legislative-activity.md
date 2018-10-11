@@ -260,6 +260,10 @@ List of legislative actions related to technology assessment in the United State
 * House Committee on Science and Astronautics, Subcommittee on Science, Research and Development, "Technology Assessment and the Environment: Hearings before the Subcommittee on Science, Research and Development." _Citation needed_.
 * House Committee on Science and Astronautics, Subcommittee on Science, Research and Development, "[Hearings on H.R. 17046](https://catalog.hathitrust.org/Record/011421595)." _Published 31-Aug-1970_.
 
+**Reports**
+
+* Congressional Research Service, "Technical information for Congress, First Edition." _18-April-1969_. 
+
 ## 90th Congress
 
 ## 89th Congress
