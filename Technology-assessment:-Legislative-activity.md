@@ -1,5 +1,7 @@
 List of legislative actions related to technology assessment in the United States Congress. Note that incidental mentions of OTA may be excluded (e.g. the OTA Director is asked to lend non-specific assistance, OTA is mentioned with other legislative agencies, and so forth).
 
+## 116th Congress
+
 ## 115th Congress
 
 **Successful legislative actions**
@@ -9,15 +11,12 @@ List of legislative actions related to technology assessment in the United State
     * Senate Version: [S. Rept. 115-274](https://www.congress.gov/congressional-report/115th-congress/senate-report/274/1). Directs a study by NAPA on technology assessment administered by GAO, as well as the expansion of GAO's tech assessment program. _Published 14-June-2018_.
     * House Version: [H. Rept. 115-696](https://www.congress.gov/congressional-report/115th-congress/house-report/696). Directed a study by NAPA or similar entity on technology assessment administered by CRS. _Published 21-May-2018_.
 
-**Pending legislative actions**
-
-* [S.3357 - Anti-Corruption and Public Integrity Act](https://www.congress.gov/bill/115th-congress/senate-bill/3357). _Introduced 21-Aug-2018_.
-* [H.Res.849](https://www.congress.gov/bill/115th-congress/house-resolution/849). _Introduced 26-Apr-2018_.
-
 **Unsuccessful legislative actions**
 
 * [H.Amdt.219 to H.R.3219](https://www.congress.gov/amendment/115th-congress/house-amendment/219). _Vote: 26-Jul-2017 ; Failed 191 - 236_.
 * [H.Amdt.761 to H.R.5895](https://www.congress.gov/amendment/115th-congress/house-amendment/761). _Vote: 8-Jun-2018; Failed 195 - 217_.
+* [S.3357 - Anti-Corruption and Public Integrity Act](https://www.congress.gov/bill/115th-congress/senate-bill/3357). _Introduced 21-Aug-2018_.
+* [H.Res.849](https://www.congress.gov/bill/115th-congress/house-resolution/849). _Introduced 26-Apr-2018_.
 
 **Hearings**
 
