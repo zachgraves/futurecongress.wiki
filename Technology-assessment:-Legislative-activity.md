@@ -2,6 +2,10 @@ List of legislative actions related to technology assessment in the United State
 
 ## 116th Congress
 
+**Pending legislative actions**
+
+* Appropriations: [House Legislative Branch Appropriations Bill](https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY2020%20Leg%20Branch%20Sub%20Markup%20Draft.pdf)
+
 ## 115th Congress
 
 **Successful legislative actions**
