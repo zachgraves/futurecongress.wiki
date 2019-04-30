@@ -4,7 +4,7 @@ List of legislative actions related to technology assessment in the United State
 
 **Pending legislative actions**
 
-* Appropriations: [House Legislative Branch Appropriations Bill](https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY2020%20Leg%20Branch%20Sub%20Markup%20Draft.pdf)
+* Appropriations: [House Legislative Branch Appropriations Bill](https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY2020%20Leg%20Branch%20Sub%20Markup%20Draft.pdf). Includes $6M in funding to revive OTA.
 
 **Other materials**
 
