@@ -6,6 +6,11 @@ List of legislative actions related to technology assessment in the United State
 
 * Appropriations: [House Legislative Branch Appropriations Bill](https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY2020%20Leg%20Branch%20Sub%20Markup%20Draft.pdf)
 
+Other materials
+
+* GAO STAA: [Initial Plan and Considerations Moving Forward](https://www.gao.gov/pdfs/about/GAOScienceTechPlan-2019-04-10.pdf)
+
+
 ## 115th Congress
 
 **Successful legislative actions**
