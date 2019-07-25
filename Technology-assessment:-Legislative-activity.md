@@ -14,6 +14,9 @@ List of legislative actions related to technology assessment in the United State
 
 * GAO STAA: [Initial Plan and Considerations Moving Forward](https://www.gao.gov/pdfs/about/GAOScienceTechPlan-2019-04-10.pdf)
 
+**Letters to Congress**
+
+* Lincoln Network, FreedomWorks, Vint Cerf, et al., “[Re: Strengthening Legislative Branch Capacity on Science and Technology](https://lincolnpolicy.org/2019/05/09/re-strengthening-legislative-branch-capacity-on-science-and-technology/).” _9-May-2019_.
 
 ## 115th Congress
 
