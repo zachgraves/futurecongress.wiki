@@ -8,7 +8,7 @@ List of legislative actions related to technology assessment in the United State
 
 **Successful legislative actions**
 
-* [Select Committee on the Modernization of Congress recommends reviving OTA](https://www.youtube.com/watch?v=VFWJSmXPDO4). Unanimous vote in favor of restoring OTA, with some changes. Non-binding recommendation.
+* [Select Committee on the Modernization of Congress recommends reviving OTA](https://www.youtube.com/watch?v=VFWJSmXPDO4&t=1619). Unanimous vote [in favor of restoring OTA](https://modernizecongress.house.gov/news/press-releases/select-committee-unanimously-approves-second-round-congressional-recommendations), with some changes. Non-binding recommendation.
 
 **Other materials**
 
