@@ -18,8 +18,12 @@ List of legislative actions related to technology assessment in the United State
 **Other materials**
 
 * GAO STAA: [Initial Plan and Considerations Moving Forward](https://www.gao.gov/pdfs/about/GAOScienceTechPlan-2019-04-10.pdf)
+* GAO [Technology Assessment Design Handbook](https://www.gao.gov/assets/710/702976.pdf) (December 2019)
 
 **Letters to Congress**
+
+* Lincoln Network and Demand Progress: "[Evaluating the 2019 NAPA Report on S&T Policy Assessment and Resources
+for Congress](https://s3.amazonaws.com/demandprogress/reports/2019-12-03_Evaluation_of_the_2019_NAPA_Report_on_ST_Policy_Assessment_and_Resources_for_Congress.pdf)" (December 3, 2019)
 
 * Lincoln Network, FreedomWorks, Vint Cerf, et al., “[Re: Strengthening Legislative Branch Capacity on Science and Technology](https://lincolnpolicy.org/2019/05/09/re-strengthening-legislative-branch-capacity-on-science-and-technology/).” _9-May-2019_.
 
