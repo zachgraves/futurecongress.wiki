@@ -4,12 +4,13 @@ List of legislative actions related to technology assessment in the United State
 
 **Pending legislative actions**
 
-* Appropriations: [House Legislative Branch Appropriations Bill](https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY2020%20Leg%20Branch%20Sub%20Markup%20Draft.pdf). Includes $6M in funding to revive OTA.
-
 * Legislation: [S. 2509](https://www.congress.gov/bill/116th-congress/senate-bill/2509). A bill to rename the Office of Technology Assessment as the Congressional Office of Technology, to revise the functions and duties of the Office, and for other purposes. Sponsored by Sen. Thom Tillis (R-NC), et al.
 
 * Legislation: [H.R. 4426](https://www.congress.gov/bill/116th-congress/house-bill/4426). A bill to rename the Office of Technology Assessment as the Congressional Office of Technology, to revise the functions and duties of the Office, and for other purposes. Sponsored by Rep. Mark Takano (D-CA), et al.
 
+**Unsuccessful legislative actions**
+
+* Appropriations: [House Legislative Branch Appropriations Bill](https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY2020%20Leg%20Branch%20Sub%20Markup%20Draft.pdf). Includes $6M in funding to revive OTA. Removed in final bill. STAA was plussed up in the final package instead.
 
 **Successful legislative actions**
 
