@@ -10,7 +10,7 @@ List of legislative actions related to technology assessment in the United State
 
 **Unsuccessful legislative actions**
 
-* Appropriations: [House Legislative Branch Appropriations Bill](https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY2020%20Leg%20Branch%20Sub%20Markup%20Draft.pdf). Includes $6M in funding to revive OTA. Removed in final bill. STAA was plussed up in the final package instead.
+* Appropriations: [House Legislative Branch Appropriations Bill FY2020](https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY2020%20Leg%20Branch%20Sub%20Markup%20Draft.pdf). Includes $6M in funding to revive OTA. Removed in final bill. STAA was plussed up in the final package instead.
 
 **Successful legislative actions**
 
