@@ -8,7 +8,7 @@ Click on one of the sections below for links and resources on technology assessm
 
 ### [Media coverage](https://github.com/zachgraves/futurecongress/wiki/Technology-assessment:-Media-coverage)
 
-### [Legislative activity](https://github.com/zachgraves/futurecongress/wiki/Technology-assessment:-Legislative-activity)
+### [Legislative activity](https://github.com/zachgraves/futurecongress/wiki/Legislative-History-of-Technology-Assessment-in-the-U.S.)
 
 ### [Agency reports and documents](https://github.com/zachgraves/futurecongress/wiki/Agency-reports-and-documents)
 
